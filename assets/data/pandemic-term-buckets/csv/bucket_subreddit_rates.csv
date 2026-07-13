@@ -1,0 +1,243 @@
+bucket,subreddit,period,unique_records,total_records,records_per_10k
+"AI, authorship, and educational technology",Baruch,post,301,119899,25.104
+"AI, authorship, and educational technology",Baruch,pre,10,12984,7.702
+"AI, authorship, and educational technology",BrooklynCollege,post,1,1105,9.05
+"AI, authorship, and educational technology",BrooklynCollege,pre,1,194,51.546
+"AI, authorship, and educational technology",CCNY,post,23,9857,23.334
+"AI, authorship, and educational technology",CCNY,pre,1,412,24.272
+"AI, authorship, and educational technology",CUNY,post,326,104559,31.179
+"AI, authorship, and educational technology",HunterCollege,post,80,26011,30.756
+"AI, authorship, and educational technology",HunterCollege,pre,2,1253,15.962
+"AI, authorship, and educational technology",QueensCollege,post,59,23993,24.591
+"AI, authorship, and educational technology",QueensCollege,pre,3,5099,5.884
+"Accessibility, disability, and accommodations",Baruch,post,123,119899,10.259
+"Accessibility, disability, and accommodations",Baruch,pre,9,12984,6.932
+"Accessibility, disability, and accommodations",BrooklynCollege,post,1,1105,9.05
+"Accessibility, disability, and accommodations",CCNY,post,15,9857,15.218
+"Accessibility, disability, and accommodations",CCNY,pre,1,412,24.272
+"Accessibility, disability, and accommodations",CUNY,post,298,104559,28.501
+"Accessibility, disability, and accommodations",CUNY,pre,4,1567,25.526
+"Accessibility, disability, and accommodations",HunterCollege,post,65,26011,24.989
+"Accessibility, disability, and accommodations",HunterCollege,pre,4,1253,31.923
+"Accessibility, disability, and accommodations",JohnJay,post,1,209,47.847
+"Accessibility, disability, and accommodations",QueensCollege,post,54,23993,22.507
+Administrative and platform infrastructure,Baruch,post,3999,119899,333.531
+Administrative and platform infrastructure,Baruch,pre,495,12984,381.238
+Administrative and platform infrastructure,BrooklynCollege,post,38,1105,343.891
+Administrative and platform infrastructure,BrooklynCollege,pre,4,194,206.186
+Administrative and platform infrastructure,CCNY,post,469,9857,475.804
+Administrative and platform infrastructure,CCNY,pre,8,412,194.175
+Administrative and platform infrastructure,CUNY,post,5584,104559,534.053
+Administrative and platform infrastructure,CUNY,pre,128,1567,816.847
+Administrative and platform infrastructure,CUNYuncensored,post,3,148,202.703
+Administrative and platform infrastructure,HunterCollege,post,1222,26011,469.801
+Administrative and platform infrastructure,HunterCollege,pre,21,1253,167.598
+Administrative and platform infrastructure,JohnJay,post,7,209,334.928
+Administrative and platform infrastructure,QueensCollege,post,1135,23993,473.055
+Administrative and platform infrastructure,QueensCollege,pre,137,5099,268.68
+"Advising, registration, transfer, and gateway courses",Baruch,post,7872,119899,656.553
+"Advising, registration, transfer, and gateway courses",Baruch,pre,981,12984,755.545
+"Advising, registration, transfer, and gateway courses",BrooklynCollege,post,58,1105,524.887
+"Advising, registration, transfer, and gateway courses",BrooklynCollege,pre,13,194,670.103
+"Advising, registration, transfer, and gateway courses",CCNY,post,1556,9857,1578.574
+"Advising, registration, transfer, and gateway courses",CCNY,pre,39,412,946.602
+"Advising, registration, transfer, and gateway courses",CUNY,post,7694,104559,735.852
+"Advising, registration, transfer, and gateway courses",CUNY,pre,153,1567,976.388
+"Advising, registration, transfer, and gateway courses",CUNYuncensored,post,3,148,202.703
+"Advising, registration, transfer, and gateway courses",HunterCollege,post,2372,26011,911.922
+"Advising, registration, transfer, and gateway courses",HunterCollege,pre,89,1253,710.295
+"Advising, registration, transfer, and gateway courses",JohnJay,post,8,209,382.775
+"Advising, registration, transfer, and gateway courses",JohnJay,pre,2,28,714.286
+"Advising, registration, transfer, and gateway courses",QueensCollege,post,1644,23993,685.2
+"Advising, registration, transfer, and gateway courses",QueensCollege,pre,222,5099,435.379
+"Campus climate, religion, and public identity",Baruch,post,142,119899,11.843
+"Campus climate, religion, and public identity",Baruch,pre,18,12984,13.863
+"Campus climate, religion, and public identity",BrooklynCollege,post,5,1105,45.249
+"Campus climate, religion, and public identity",CCNY,post,30,9857,30.435
+"Campus climate, religion, and public identity",CUNY,post,136,104559,13.007
+"Campus climate, religion, and public identity",CUNY,pre,4,1567,25.526
+"Campus climate, religion, and public identity",CUNYuncensored,post,1,148,67.568
+"Campus climate, religion, and public identity",HunterCollege,post,99,26011,38.061
+"Campus climate, religion, and public identity",HunterCollege,pre,3,1253,23.943
+"Campus climate, religion, and public identity",QueensCollege,post,45,23993,18.755
+"Campus climate, religion, and public identity",QueensCollege,pre,11,5099,21.573
+Campus services and daily logistics,Baruch,post,3188,119899,265.89
+Campus services and daily logistics,Baruch,pre,394,12984,303.45
+Campus services and daily logistics,BrooklynCollege,post,32,1105,289.593
+Campus services and daily logistics,BrooklynCollege,pre,3,194,154.639
+Campus services and daily logistics,CCNY,post,312,9857,316.526
+Campus services and daily logistics,CCNY,pre,12,412,291.262
+Campus services and daily logistics,CUNY,post,2784,104559,266.261
+Campus services and daily logistics,CUNY,pre,35,1567,223.357
+Campus services and daily logistics,CUNYuncensored,post,3,148,202.703
+Campus services and daily logistics,HunterCollege,post,932,26011,358.31
+Campus services and daily logistics,HunterCollege,pre,75,1253,598.563
+Campus services and daily logistics,JohnJay,post,1,209,47.847
+Campus services and daily logistics,QueensCollege,post,671,23993,279.665
+Campus services and daily logistics,QueensCollege,pre,130,5099,254.952
+"Food, transit, and commuting",Baruch,post,1188,119899,99.083
+"Food, transit, and commuting",Baruch,pre,151,12984,116.297
+"Food, transit, and commuting",BrooklynCollege,post,25,1105,226.244
+"Food, transit, and commuting",BrooklynCollege,pre,6,194,309.278
+"Food, transit, and commuting",CCNY,post,211,9857,214.061
+"Food, transit, and commuting",CCNY,pre,11,412,266.99
+"Food, transit, and commuting",CUNY,post,1664,104559,159.145
+"Food, transit, and commuting",CUNY,pre,35,1567,223.357
+"Food, transit, and commuting",CUNYuncensored,post,1,148,67.568
+"Food, transit, and commuting",HunterCollege,post,354,26011,136.096
+"Food, transit, and commuting",HunterCollege,pre,44,1253,351.157
+"Food, transit, and commuting",JohnJay,post,1,209,47.847
+"Food, transit, and commuting",JohnJay,pre,4,28,1428.571
+"Food, transit, and commuting",QueensCollege,post,458,23993,190.889
+"Food, transit, and commuting",QueensCollege,pre,98,5099,192.195
+"Grading, relief, and basic needs",Baruch,post,513,119899,42.786
+"Grading, relief, and basic needs",Baruch,pre,37,12984,28.497
+"Grading, relief, and basic needs",BrooklynCollege,post,3,1105,27.149
+"Grading, relief, and basic needs",CCNY,post,49,9857,49.711
+"Grading, relief, and basic needs",CUNY,post,2104,104559,201.226
+"Grading, relief, and basic needs",CUNY,pre,19,1567,121.251
+"Grading, relief, and basic needs",CUNYuncensored,post,7,148,472.973
+"Grading, relief, and basic needs",HunterCollege,post,174,26011,66.895
+"Grading, relief, and basic needs",HunterCollege,pre,5,1253,39.904
+"Grading, relief, and basic needs",QueensCollege,post,165,23993,68.77
+"Grading, relief, and basic needs",QueensCollege,pre,14,5099,27.456
+"International, immigration, multilingual, race, gender, and belonging",Baruch,post,744,119899,62.052
+"International, immigration, multilingual, race, gender, and belonging",Baruch,pre,47,12984,36.198
+"International, immigration, multilingual, race, gender, and belonging",BrooklynCollege,post,12,1105,108.597
+"International, immigration, multilingual, race, gender, and belonging",BrooklynCollege,pre,1,194,51.546
+"International, immigration, multilingual, race, gender, and belonging",CCNY,post,47,9857,47.682
+"International, immigration, multilingual, race, gender, and belonging",CCNY,pre,7,412,169.903
+"International, immigration, multilingual, race, gender, and belonging",CUNY,post,928,104559,88.754
+"International, immigration, multilingual, race, gender, and belonging",CUNY,pre,12,1567,76.579
+"International, immigration, multilingual, race, gender, and belonging",CUNYuncensored,post,7,148,472.973
+"International, immigration, multilingual, race, gender, and belonging",HunterCollege,post,130,26011,49.979
+"International, immigration, multilingual, race, gender, and belonging",HunterCollege,pre,7,1253,55.866
+"International, immigration, multilingual, race, gender, and belonging",JohnJay,post,2,209,95.694
+"International, immigration, multilingual, race, gender, and belonging",QueensCollege,post,109,23993,45.43
+"International, immigration, multilingual, race, gender, and belonging",QueensCollege,pre,14,5099,27.456
+"Labor, underfunding, and austerity",Baruch,post,181,119899,15.096
+"Labor, underfunding, and austerity",Baruch,pre,19,12984,14.633
+"Labor, underfunding, and austerity",BrooklynCollege,post,5,1105,45.249
+"Labor, underfunding, and austerity",CCNY,post,13,9857,13.189
+"Labor, underfunding, and austerity",CCNY,pre,1,412,24.272
+"Labor, underfunding, and austerity",CUNY,post,363,104559,34.717
+"Labor, underfunding, and austerity",CUNY,pre,13,1567,82.961
+"Labor, underfunding, and austerity",HunterCollege,post,59,26011,22.683
+"Labor, underfunding, and austerity",HunterCollege,pre,10,1253,79.808
+"Labor, underfunding, and austerity",QueensCollege,post,84,23993,35.01
+"Labor, underfunding, and austerity",QueensCollege,pre,18,5099,35.301
+Later culture and method controls,Baruch,post,435,119899,36.281
+Later culture and method controls,BrooklynCollege,post,1,1105,9.05
+Later culture and method controls,CCNY,post,13,9857,13.189
+Later culture and method controls,CUNY,post,807,104559,77.181
+Later culture and method controls,HunterCollege,post,26,26011,9.996
+Later culture and method controls,QueensCollege,post,3,23993,1.25
+Material conditions and housing,Baruch,post,1582,119899,131.944
+Material conditions and housing,Baruch,pre,190,12984,146.334
+Material conditions and housing,BrooklynCollege,post,29,1105,262.443
+Material conditions and housing,BrooklynCollege,pre,6,194,309.278
+Material conditions and housing,CCNY,post,208,9857,211.018
+Material conditions and housing,CCNY,pre,21,412,509.709
+Material conditions and housing,CUNY,post,1182,104559,113.046
+Material conditions and housing,CUNY,pre,13,1567,82.961
+Material conditions and housing,CUNYuncensored,post,9,148,608.108
+Material conditions and housing,HunterCollege,post,693,26011,266.426
+Material conditions and housing,HunterCollege,pre,66,1253,526.736
+Material conditions and housing,JohnJay,post,10,209,478.469
+Material conditions and housing,JohnJay,pre,2,28,714.286
+Material conditions and housing,QueensCollege,post,227,23993,94.611
+Material conditions and housing,QueensCollege,pre,82,5099,160.816
+Mental health and social strain,Baruch,post,1347,119899,112.345
+Mental health and social strain,Baruch,pre,153,12984,117.837
+Mental health and social strain,BrooklynCollege,post,27,1105,244.344
+Mental health and social strain,BrooklynCollege,pre,1,194,51.546
+Mental health and social strain,CCNY,post,128,9857,129.857
+Mental health and social strain,CCNY,pre,3,412,72.816
+Mental health and social strain,CUNY,post,1676,104559,160.292
+Mental health and social strain,CUNY,pre,18,1567,114.869
+Mental health and social strain,CUNYuncensored,post,7,148,472.973
+Mental health and social strain,HunterCollege,post,515,26011,197.993
+Mental health and social strain,HunterCollege,pre,25,1253,199.521
+Mental health and social strain,JohnJay,post,7,209,334.928
+Mental health and social strain,JohnJay,pre,1,28,357.143
+Mental health and social strain,QueensCollege,post,320,23993,133.372
+Mental health and social strain,QueensCollege,pre,72,5099,141.204
+Public health and campus access,Baruch,post,1672,119899,139.451
+Public health and campus access,Baruch,pre,9,12984,6.932
+Public health and campus access,BrooklynCollege,post,32,1105,289.593
+Public health and campus access,CCNY,post,55,9857,55.798
+Public health and campus access,CUNY,post,2086,104559,199.505
+Public health and campus access,CUNY,pre,1,1567,6.382
+Public health and campus access,CUNYuncensored,post,21,148,1418.919
+Public health and campus access,HunterCollege,post,204,26011,78.428
+Public health and campus access,HunterCollege,pre,1,1253,7.981
+Public health and campus access,JohnJay,post,9,209,430.622
+Public health and campus access,QueensCollege,post,585,23993,243.821
+Public health and campus access,QueensCollege,pre,7,5099,13.728
+Remote exams and surveillance,Baruch,post,848,119899,70.726
+Remote exams and surveillance,Baruch,pre,99,12984,76.248
+Remote exams and surveillance,BrooklynCollege,post,2,1105,18.1
+Remote exams and surveillance,CCNY,post,16,9857,16.232
+Remote exams and surveillance,CCNY,pre,2,412,48.544
+Remote exams and surveillance,CUNY,post,367,104559,35.1
+Remote exams and surveillance,CUNY,pre,2,1567,12.763
+Remote exams and surveillance,HunterCollege,post,68,26011,26.143
+Remote exams and surveillance,HunterCollege,pre,2,1253,15.962
+Remote exams and surveillance,QueensCollege,post,213,23993,88.776
+Remote exams and surveillance,QueensCollege,pre,25,5099,49.029
+Remote instruction and course modality,Baruch,post,2446,119899,204.005
+Remote instruction and course modality,Baruch,pre,85,12984,65.465
+Remote instruction and course modality,BrooklynCollege,post,24,1105,217.195
+Remote instruction and course modality,BrooklynCollege,pre,1,194,51.546
+Remote instruction and course modality,CCNY,post,138,9857,140.002
+Remote instruction and course modality,CCNY,pre,2,412,48.544
+Remote instruction and course modality,CUNY,post,2091,104559,199.983
+Remote instruction and course modality,CUNY,pre,5,1567,31.908
+Remote instruction and course modality,CUNYuncensored,post,4,148,270.27
+Remote instruction and course modality,HunterCollege,post,339,26011,130.329
+Remote instruction and course modality,HunterCollege,pre,7,1253,55.866
+Remote instruction and course modality,JohnJay,post,4,209,191.388
+Remote instruction and course modality,QueensCollege,post,541,23993,225.482
+Remote instruction and course modality,QueensCollege,pre,20,5099,39.223
+"Safety, security, and public conflict",Baruch,post,573,119899,47.79
+"Safety, security, and public conflict",Baruch,pre,28,12984,21.565
+"Safety, security, and public conflict",BrooklynCollege,post,3,1105,27.149
+"Safety, security, and public conflict",BrooklynCollege,pre,1,194,51.546
+"Safety, security, and public conflict",CCNY,post,102,9857,103.48
+"Safety, security, and public conflict",CCNY,pre,3,412,72.816
+"Safety, security, and public conflict",CUNY,post,952,104559,91.049
+"Safety, security, and public conflict",CUNY,pre,5,1567,31.908
+"Safety, security, and public conflict",CUNYuncensored,post,2,148,135.135
+"Safety, security, and public conflict",HunterCollege,post,164,26011,63.05
+"Safety, security, and public conflict",HunterCollege,pre,15,1253,119.713
+"Safety, security, and public conflict",JohnJay,post,3,209,143.541
+"Safety, security, and public conflict",QueensCollege,post,185,23993,77.106
+"Safety, security, and public conflict",QueensCollege,pre,19,5099,37.262
+Student group chats and peer networks,Baruch,post,567,119899,47.29
+Student group chats and peer networks,Baruch,pre,22,12984,16.944
+Student group chats and peer networks,BrooklynCollege,post,29,1105,262.443
+Student group chats and peer networks,BrooklynCollege,pre,1,194,51.546
+Student group chats and peer networks,CCNY,post,81,9857,82.175
+Student group chats and peer networks,CCNY,pre,3,412,72.816
+Student group chats and peer networks,CUNY,post,283,104559,27.066
+Student group chats and peer networks,CUNY,pre,8,1567,51.053
+Student group chats and peer networks,CUNYuncensored,post,11,148,743.243
+Student group chats and peer networks,HunterCollege,post,189,26011,72.662
+Student group chats and peer networks,HunterCollege,pre,5,1253,39.904
+Student group chats and peer networks,JohnJay,post,8,209,382.775
+Student group chats and peer networks,JohnJay,pre,3,28,1071.429
+Student group chats and peer networks,QueensCollege,post,271,23993,112.95
+Student group chats and peer networks,QueensCollege,pre,38,5099,74.524
+"Trust, moderation, scams, and peer repair",Baruch,post,639,119899,53.295
+"Trust, moderation, scams, and peer repair",Baruch,pre,83,12984,63.925
+"Trust, moderation, scams, and peer repair",BrooklynCollege,post,6,1105,54.299
+"Trust, moderation, scams, and peer repair",BrooklynCollege,pre,4,194,206.186
+"Trust, moderation, scams, and peer repair",CCNY,post,53,9857,53.769
+"Trust, moderation, scams, and peer repair",CUNY,post,976,104559,93.344
+"Trust, moderation, scams, and peer repair",CUNY,pre,24,1567,153.159
+"Trust, moderation, scams, and peer repair",CUNYuncensored,post,10,148,675.676
+"Trust, moderation, scams, and peer repair",HunterCollege,post,207,26011,79.582
+"Trust, moderation, scams, and peer repair",HunterCollege,pre,16,1253,127.694
+"Trust, moderation, scams, and peer repair",JohnJay,post,3,209,143.541
+"Trust, moderation, scams, and peer repair",QueensCollege,post,266,23993,110.866
+"Trust, moderation, scams, and peer repair",QueensCollege,pre,40,5099,78.447

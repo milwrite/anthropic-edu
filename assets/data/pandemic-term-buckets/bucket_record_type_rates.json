@@ -1,0 +1,594 @@
+[
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 658,
+    "total_records": 231841,
+    "records_per_10k": 28.382
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 14,
+    "total_records": 15399,
+    "records_per_10k": 9.091
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 132,
+    "total_records": 53940,
+    "records_per_10k": 24.472
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 6138,
+    "records_per_10k": 4.888
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 438,
+    "total_records": 231841,
+    "records_per_10k": 18.892
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 13,
+    "total_records": 15399,
+    "records_per_10k": 8.442
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 119,
+    "total_records": 53940,
+    "records_per_10k": 22.062
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 5,
+    "total_records": 6138,
+    "records_per_10k": 8.146
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 8736,
+    "total_records": 231841,
+    "records_per_10k": 376.81
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 489,
+    "total_records": 15399,
+    "records_per_10k": 317.553
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 3721,
+    "total_records": 53940,
+    "records_per_10k": 689.841
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 304,
+    "total_records": 6138,
+    "records_per_10k": 495.275
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 15460,
+    "total_records": 231841,
+    "records_per_10k": 666.836
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 936,
+    "total_records": 15399,
+    "records_per_10k": 607.832
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 5747,
+    "total_records": 53940,
+    "records_per_10k": 1065.443
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 563,
+    "total_records": 6138,
+    "records_per_10k": 917.237
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 345,
+    "total_records": 231841,
+    "records_per_10k": 14.881
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 22,
+    "total_records": 15399,
+    "records_per_10k": 14.287
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 113,
+    "total_records": 53940,
+    "records_per_10k": 20.949
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 14,
+    "total_records": 6138,
+    "records_per_10k": 22.809
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 6233,
+    "total_records": 231841,
+    "records_per_10k": 268.848
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 454,
+    "total_records": 15399,
+    "records_per_10k": 294.824
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 1690,
+    "total_records": 53940,
+    "records_per_10k": 313.311
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 195,
+    "total_records": 6138,
+    "records_per_10k": 317.693
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 3158,
+    "total_records": 231841,
+    "records_per_10k": 136.214
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 238,
+    "total_records": 15399,
+    "records_per_10k": 154.555
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 744,
+    "total_records": 53940,
+    "records_per_10k": 137.931
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 111,
+    "total_records": 6138,
+    "records_per_10k": 180.841
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 2136,
+    "total_records": 231841,
+    "records_per_10k": 92.132
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 40,
+    "total_records": 15399,
+    "records_per_10k": 25.976
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 879,
+    "total_records": 53940,
+    "records_per_10k": 162.959
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 35,
+    "total_records": 6138,
+    "records_per_10k": 57.022
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 1290,
+    "total_records": 231841,
+    "records_per_10k": 55.642
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 58,
+    "total_records": 15399,
+    "records_per_10k": 37.665
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 689,
+    "total_records": 53940,
+    "records_per_10k": 127.735
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 30,
+    "total_records": 6138,
+    "records_per_10k": 48.876
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 605,
+    "total_records": 231841,
+    "records_per_10k": 26.095
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 47,
+    "total_records": 15399,
+    "records_per_10k": 30.521
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 100,
+    "total_records": 53940,
+    "records_per_10k": 18.539
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 14,
+    "total_records": 6138,
+    "records_per_10k": 22.809
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 770,
+    "total_records": 231841,
+    "records_per_10k": 33.212
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 515,
+    "total_records": 53940,
+    "records_per_10k": 95.476
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 2919,
+    "total_records": 231841,
+    "records_per_10k": 125.905
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 250,
+    "total_records": 15399,
+    "records_per_10k": 162.348
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 1021,
+    "total_records": 53940,
+    "records_per_10k": 189.284
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 130,
+    "total_records": 6138,
+    "records_per_10k": 211.795
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 3124,
+    "total_records": 231841,
+    "records_per_10k": 134.748
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 187,
+    "total_records": 15399,
+    "records_per_10k": 121.436
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 903,
+    "total_records": 53940,
+    "records_per_10k": 167.408
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 86,
+    "total_records": 6138,
+    "records_per_10k": 140.111
+  },
+  {
+    "bucket": "Public health and campus access",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 3679,
+    "total_records": 231841,
+    "records_per_10k": 158.686
+  },
+  {
+    "bucket": "Public health and campus access",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 12,
+    "total_records": 15399,
+    "records_per_10k": 7.793
+  },
+  {
+    "bucket": "Public health and campus access",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 985,
+    "total_records": 53940,
+    "records_per_10k": 182.61
+  },
+  {
+    "bucket": "Public health and campus access",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 6138,
+    "records_per_10k": 9.775
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 1274,
+    "total_records": 231841,
+    "records_per_10k": 54.951
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 100,
+    "total_records": 15399,
+    "records_per_10k": 64.939
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 240,
+    "total_records": 53940,
+    "records_per_10k": 44.494
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 30,
+    "total_records": 6138,
+    "records_per_10k": 48.876
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 4075,
+    "total_records": 231841,
+    "records_per_10k": 175.767
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 70,
+    "total_records": 15399,
+    "records_per_10k": 45.457
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 1512,
+    "total_records": 53940,
+    "records_per_10k": 280.311
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 50,
+    "total_records": 6138,
+    "records_per_10k": 81.46
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 1666,
+    "total_records": 231841,
+    "records_per_10k": 71.86
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 42,
+    "total_records": 15399,
+    "records_per_10k": 27.274
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 318,
+    "total_records": 53940,
+    "records_per_10k": 58.954
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 29,
+    "total_records": 6138,
+    "records_per_10k": 47.247
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 1053,
+    "total_records": 231841,
+    "records_per_10k": 45.419
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 46,
+    "total_records": 15399,
+    "records_per_10k": 29.872
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 386,
+    "total_records": 53940,
+    "records_per_10k": 71.561
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 34,
+    "total_records": 6138,
+    "records_per_10k": 55.393
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "record_type": "comment",
+    "period": "post",
+    "unique_records": 1299,
+    "total_records": 231841,
+    "records_per_10k": 56.03
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "record_type": "comment",
+    "period": "pre",
+    "unique_records": 82,
+    "total_records": 15399,
+    "records_per_10k": 53.25
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "record_type": "submission",
+    "period": "post",
+    "unique_records": 861,
+    "total_records": 53940,
+    "records_per_10k": 159.622
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "record_type": "submission",
+    "period": "pre",
+    "unique_records": 85,
+    "total_records": 6138,
+    "records_per_10k": 138.482
+  }
+]

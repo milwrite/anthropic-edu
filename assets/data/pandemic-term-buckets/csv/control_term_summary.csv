@@ -1,0 +1,26 @@
+bucket,term,note,role,pre_count,post_count,pre_per_10k,post_per_10k,rate_ratio,new_after_march_2020,first_date,first_subreddit,first_record_type,post_submissions,post_comments,top_post_subreddits
+"AI, authorship, and educational technology",artificial intelligence/AI,AI vocabulary.,later_control,9,424,4.179,14.837,3.55,False,2018-04-29,Baruch,comment,79,345,CUNY:193; Baruch:153; HunterCollege:37; QueensCollege:32
+"AI, authorship, and educational technology",ChatGPT/GPT,ChatGPT and GPT-family model talk.,later_control,0,231,0.0,8.083,,True,2022-12-20,Baruch,comment,24,207,Baruch:100; CUNY:85; QueensCollege:18; HunterCollege:18
+"AI, authorship, and educational technology",prompt/prompting,Prompting vocabulary.,later_control,7,146,3.25,5.109,1.572,False,2016-09-06,CCNY,submission,28,118,Baruch:56; CUNY:50; HunterCollege:25; QueensCollege:10
+"AI, authorship, and educational technology",AI detector(s),AI detection vocabulary.,later_control,0,30,0.0,1.05,,True,2023-01-25,Baruch,submission,7,23,Baruch:11; HunterCollege:10; CUNY:7; QueensCollege:2
+"AI, authorship, and educational technology",AI-generated/AI-written,AI authorship wording.,later_control,0,19,0.0,0.665,,True,2023-01-02,Baruch,comment,4,15,Baruch:10; CUNY:7; HunterCollege:2
+"AI, authorship, and educational technology",AI accusation,Disputed AI-use accusation language.,later_control,0,8,0.0,0.28,,True,2024-10-17,CUNY,submission,5,3,CUNY:5; Baruch:3
+"AI, authorship, and educational technology",GPTZero,AI detection vendor.,later_control,0,7,0.0,0.245,,True,2023-12-14,Baruch,comment,1,6,Baruch:6; QueensCollege:1
+"AI, authorship, and educational technology",Claude,AI platform.,later_control,0,5,0.0,0.175,,True,2022-02-01,Baruch,submission,4,1,Baruch:4; CUNY:1
+"AI, authorship, and educational technology",hallucination,AI error vocabulary.,later_control,0,5,0.0,0.175,,True,2020-03-01,Baruch,submission,2,3,Baruch:4; HunterCollege:1
+"AI, authorship, and educational technology",generative AI,Generative AI phrase.,later_control,0,3,0.0,0.105,,True,2024-10-20,CUNY,comment,1,2,CUNY:3
+"AI, authorship, and educational technology",large language model/LLM,Large-language-model vocabulary.,later_control,0,3,0.0,0.105,,True,2023-11-12,Baruch,comment,0,3,CUNY:1; Baruch:1; CCNY:1
+"AI, authorship, and educational technology",Copilot,AI platform.,later_control,0,3,0.0,0.105,,True,2024-10-28,Baruch,comment,1,2,CUNY:1; Baruch:1; HunterCollege:1
+"AI, authorship, and educational technology",Gemini/Bard,Google AI platform vocabulary.,later_control,0,3,0.0,0.105,,True,2025-01-21,CUNY,comment,1,2,CUNY:2; Baruch:1
+"AI, authorship, and educational technology",OpenAI,AI platform.,later_control,0,2,0.0,0.07,,True,2023-11-12,Baruch,comment,0,2,Baruch:2
+"AI, authorship, and educational technology",prompt engineering,Prompt-engineering phrase.,later_control,0,1,0.0,0.035,,True,2023-11-12,Baruch,comment,0,1,Baruch:1
+"AI, authorship, and educational technology",AI essay/paper,AI and student-writing phrase.,later_control,0,1,0.0,0.035,,True,2023-01-25,Baruch,submission,1,0,Baruch:1
+"AI, authorship, and educational technology",AI policy/syllabus,Course policy and syllabus AI language.,later_control,0,1,0.0,0.035,,True,2024-10-19,CUNY,comment,0,1,CUNY:1
+"AI, authorship, and educational technology",Turnitin AI,AI detection in Turnitin.,later_control,0,0,0.0,0.0,,False,,,,0,0,
+"AI, authorship, and educational technology",Perplexity,AI search platform.,later_control,0,0,0.0,0.0,,False,,,,0,0,
+"AI, authorship, and educational technology",AI citation,Citation and attribution around AI tools.,later_control,0,0,0.0,0.0,,False,,,,0,0,
+Later culture and method controls,rad tech,Program-interest control.,later_control,0,455,0.0,15.921,,True,2020-03-10,CUNY,submission,157,298,CUNY:452; QueensCollege:2; HunterCollege:1
+Later culture and method controls,OPM,Program-name control.,later_control,0,351,0.0,12.282,,True,2021-02-12,Baruch,comment,173,178,Baruch:351
+Later culture and method controls,HESI,Program-gate control.,later_control,0,273,0.0,9.553,,True,2020-12-02,CUNY,submission,44,229,CUNY:270; HunterCollege:3
+Later culture and method controls,am I cooked,Post-2023 student vernacular control.,later_control,0,116,0.0,4.059,,True,2023-12-23,Baruch,submission,101,15,CUNY:58; Baruch:38; HunterCollege:12; CCNY:8
+Later culture and method controls,TikTok,Platform-culture control.,later_control,0,94,0.0,3.289,,True,2020-05-17,Baruch,submission,40,54,Baruch:46; CUNY:31; HunterCollege:10; CCNY:5

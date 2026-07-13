@@ -1,0 +1,36 @@
+---
+layout: default
+title: CUNY Reddit Stories
+---
+<main>
+  <h1>{{ site.title }}</h1>
+  {% assign vignettes = site.vignettes | sort: 'year' %}
+  <p class="subtitle">{{ site.description | replace: '.', '' }}, {{ vignettes.first.year }}&ndash;{{ vignettes.last.year }}.</p>
+
+  <p>
+    <a class="read-all-link" href="{{ '/all/' | relative_url }}">Read all on one page &rarr;</a>
+    <a class="read-all-link" href="{{ '/pandemic-term-buckets/' | relative_url }}">Explore pandemic term buckets &rarr;</a>
+  </p>
+
+  <h2>Preface</h2>
+  {% include preface.html %}
+
+  <h2>Vignettes</h2>
+  <ol class="vlist">
+    {% for v in vignettes %}
+    <li>
+      <a href="{{ v.url | relative_url }}">
+        <span class="yr">{{ v.year }}</span>
+        <span class="title">{{ v.title }}</span>
+      </a>
+      {% if v.subreddits %}
+      <span class="subs">{% for s in v.subreddits %}r/{{ s }}{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</span>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+
+  {% assign coda = site.manuscript | where_exp: "doc", "doc.path contains 'coda'" | first %}
+  <h2>Coda</h2>
+  {{ coda.content | markdownify }}
+</main>

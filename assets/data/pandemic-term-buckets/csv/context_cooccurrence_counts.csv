@@ -1,0 +1,333 @@
+left_context,right_context,period,records
+advising/registration,institution response,post,9240
+advising/registration,course modality,post,9152
+course modality,institution response,post,8957
+institution response,services/logistics,post,3748
+institution response,platform/admin tools,post,3622
+course modality,platform/admin tools,post,3534
+housing/facilities,institution response,post,3342
+course modality,housing/facilities,post,3303
+advising/registration,housing/facilities,post,3178
+course modality,exam surveillance,post,2921
+aid and basic needs,institution response,post,2825
+exam surveillance,institution response,post,2285
+course modality,food/transit,post,2276
+advising/registration,platform/admin tools,post,2233
+course modality,services/logistics,post,2071
+course modality,mental/social,post,2027
+advising/registration,ai/authorship,post,1927
+food/transit,institution response,post,1748
+aid and basic needs,services/logistics,post,1729
+aid and basic needs,course modality,post,1690
+belonging/identity,course modality,post,1681
+advising/registration,exam surveillance,post,1623
+course modality,health policy/access,post,1602
+institution response,mental/social,post,1554
+belonging/identity,institution response,post,1534
+advising/registration,services/logistics,post,1480
+advising/registration,aid and basic needs,post,1440
+institution response,trust/moderation/peer repair,post,1412
+aid and basic needs,platform/admin tools,post,1388
+health policy/access,institution response,post,1339
+food/transit,housing/facilities,post,1337
+housing/facilities,mental/social,post,1164
+advising/registration,belonging/identity,post,1076
+food/transit,mental/social,post,1065
+advising/registration,food/transit,post,1039
+ai/authorship,course modality,post,1014
+safety/security/conflict,trust/moderation/peer repair,post,986
+course modality,trust/moderation/peer repair,post,971
+belonging/identity,housing/facilities,post,951
+advising/registration,mental/social,post,905
+exam surveillance,housing/facilities,post,901
+housing/facilities,platform/admin tools,post,856
+exam surveillance,health policy/access,post,846
+ai/authorship,institution response,post,833
+housing/facilities,services/logistics,post,821
+aid and basic needs,housing/facilities,post,737
+platform/admin tools,services/logistics,post,705
+aid and basic needs,food/transit,post,638
+exam surveillance,platform/admin tools,post,594
+health policy/access,housing/facilities,post,594
+belonging/identity,food/transit,post,569
+exam surveillance,food/transit,post,559
+belonging/identity,mental/social,post,555
+housing/facilities,trust/moderation/peer repair,post,536
+institution response,safety/security/conflict,post,532
+course modality,peer networks/group chats,post,517
+belonging/identity,platform/admin tools,post,510
+exam surveillance,mental/social,post,504
+advising/registration,trust/moderation/peer repair,post,499
+belonging/identity,exam surveillance,post,486
+food/transit,services/logistics,post,433
+mental/social,services/logistics,post,426
+ai/authorship,housing/facilities,post,419
+health policy/access,mental/social,post,419
+ai/authorship,platform/admin tools,post,416
+food/transit,platform/admin tools,post,414
+advising/registration,health policy/access,post,410
+aid and basic needs,trust/moderation/peer repair,post,410
+aid and basic needs,belonging/identity,post,393
+accessibility/accommodations,institution response,post,383
+aid and basic needs,mental/social,post,382
+platform/admin tools,trust/moderation/peer repair,post,372
+exam surveillance,services/logistics,post,367
+accessibility/accommodations,course modality,post,360
+institution response,labor/austerity,post,351
+exam surveillance,trust/moderation/peer repair,post,348
+food/transit,health policy/access,post,333
+belonging/identity,health policy/access,post,323
+ai/authorship,services/logistics,post,313
+mental/social,platform/admin tools,post,313
+belonging/identity,services/logistics,post,306
+services/logistics,trust/moderation/peer repair,post,285
+food/transit,trust/moderation/peer repair,post,280
+institution response,peer networks/group chats,post,277
+housing/facilities,safety/security/conflict,post,265
+mental/social,trust/moderation/peer repair,post,259
+accessibility/accommodations,trust/moderation/peer repair,post,255
+course modality,labor/austerity,post,253
+aid and basic needs,exam surveillance,post,247
+ai/authorship,exam surveillance,post,244
+mental/social,peer networks/group chats,post,243
+belonging/identity,trust/moderation/peer repair,post,236
+health policy/access,trust/moderation/peer repair,post,236
+health policy/access,platform/admin tools,post,226
+health policy/access,services/logistics,post,199
+accessibility/accommodations,housing/facilities,post,198
+aid and basic needs,health policy/access,post,192
+ai/authorship,food/transit,post,191
+course modality,safety/security/conflict,post,184
+accessibility/accommodations,exam surveillance,post,157
+ai/authorship,aid and basic needs,post,156
+safety/security/conflict,services/logistics,post,156
+housing/facilities,peer networks/group chats,post,155
+accessibility/accommodations,advising/registration,post,153
+accessibility/accommodations,mental/social,post,146
+ai/authorship,belonging/identity,post,145
+food/transit,safety/security/conflict,post,141
+ai/authorship,mental/social,post,136
+housing/facilities,labor/austerity,post,136
+accessibility/accommodations,food/transit,post,134
+exam surveillance,peer networks/group chats,post,133
+mental/social,safety/security/conflict,post,133
+exam surveillance,safety/security/conflict,post,124
+food/transit,peer networks/group chats,post,114
+campus climate/religion,institution response,post,109
+campus climate/religion,housing/facilities,post,104
+accessibility/accommodations,belonging/identity,post,103
+campus climate/religion,course modality,post,100
+belonging/identity,safety/security/conflict,post,99
+accessibility/accommodations,health policy/access,post,96
+ai/authorship,trust/moderation/peer repair,post,96
+aid and basic needs,safety/security/conflict,post,93
+advising/registration,safety/security/conflict,post,90
+health policy/access,safety/security/conflict,post,90
+advising/registration,labor/austerity,post,83
+advising/registration,peer networks/group chats,post,78
+peer networks/group chats,platform/admin tools,post,77
+ai/authorship,health policy/access,post,76
+belonging/identity,campus climate/religion,post,72
+food/transit,labor/austerity,post,72
+accessibility/accommodations,aid and basic needs,post,70
+labor/austerity,mental/social,post,68
+platform/admin tools,safety/security/conflict,post,67
+campus climate/religion,mental/social,post,66
+exam surveillance,labor/austerity,post,65
+accessibility/accommodations,platform/admin tools,post,63
+campus climate/religion,food/transit,post,63
+accessibility/accommodations,services/logistics,post,53
+belonging/identity,labor/austerity,post,50
+belonging/identity,peer networks/group chats,post,49
+campus climate/religion,safety/security/conflict,post,49
+peer networks/group chats,trust/moderation/peer repair,post,49
+health policy/access,peer networks/group chats,post,47
+campus climate/religion,exam surveillance,post,45
+health policy/access,labor/austerity,post,41
+ai/authorship,safety/security/conflict,post,37
+labor/austerity,platform/admin tools,post,33
+peer networks/group chats,services/logistics,post,32
+advising/registration,campus climate/religion,post,31
+aid and basic needs,labor/austerity,post,29
+labor/austerity,trust/moderation/peer repair,post,29
+accessibility/accommodations,safety/security/conflict,post,28
+accessibility/accommodations,ai/authorship,post,27
+ai/authorship,labor/austerity,post,25
+labor/austerity,safety/security/conflict,post,25
+aid and basic needs,campus climate/religion,post,24
+labor/austerity,services/logistics,post,24
+aid and basic needs,peer networks/group chats,post,22
+accessibility/accommodations,labor/austerity,post,18
+ai/authorship,peer networks/group chats,post,18
+campus climate/religion,trust/moderation/peer repair,post,16
+campus climate/religion,health policy/access,post,15
+accessibility/accommodations,campus climate/religion,post,13
+campus climate/religion,services/logistics,post,13
+peer networks/group chats,safety/security/conflict,post,11
+accessibility/accommodations,peer networks/group chats,post,10
+campus climate/religion,platform/admin tools,post,8
+labor/austerity,peer networks/group chats,post,8
+ai/authorship,campus climate/religion,post,7
+campus climate/religion,labor/austerity,post,5
+campus climate/religion,peer networks/group chats,post,1
+advising/registration,course modality,pre,654
+course modality,institution response,pre,562
+advising/registration,institution response,pre,503
+course modality,housing/facilities,pre,272
+advising/registration,housing/facilities,pre,262
+housing/facilities,institution response,pre,255
+institution response,services/logistics,pre,255
+course modality,platform/admin tools,pre,247
+course modality,exam surveillance,pre,201
+course modality,services/logistics,pre,188
+course modality,food/transit,pre,187
+institution response,platform/admin tools,pre,183
+exam surveillance,institution response,pre,166
+course modality,mental/social,pre,148
+food/transit,institution response,pre,139
+advising/registration,exam surveillance,pre,130
+food/transit,housing/facilities,pre,130
+advising/registration,platform/admin tools,pre,128
+aid and basic needs,institution response,pre,123
+institution response,mental/social,pre,114
+housing/facilities,mental/social,pre,108
+food/transit,mental/social,pre,107
+belonging/identity,course modality,pre,102
+aid and basic needs,course modality,pre,101
+advising/registration,services/logistics,pre,100
+advising/registration,ai/authorship,pre,97
+aid and basic needs,services/logistics,pre,91
+belonging/identity,institution response,pre,91
+advising/registration,food/transit,pre,90
+institution response,trust/moderation/peer repair,pre,81
+course modality,trust/moderation/peer repair,pre,78
+housing/facilities,services/logistics,pre,75
+exam surveillance,housing/facilities,pre,72
+aid and basic needs,platform/admin tools,pre,65
+advising/registration,aid and basic needs,pre,64
+advising/registration,mental/social,pre,62
+exam surveillance,food/transit,pre,56
+belonging/identity,housing/facilities,pre,55
+advising/registration,belonging/identity,pre,54
+housing/facilities,platform/admin tools,pre,54
+ai/authorship,course modality,pre,50
+aid and basic needs,housing/facilities,pre,47
+belonging/identity,food/transit,pre,44
+exam surveillance,mental/social,pre,44
+housing/facilities,trust/moderation/peer repair,pre,42
+food/transit,services/logistics,pre,41
+advising/registration,trust/moderation/peer repair,pre,40
+institution response,labor/austerity,pre,38
+exam surveillance,platform/admin tools,pre,37
+exam surveillance,services/logistics,pre,36
+mental/social,services/logistics,pre,36
+platform/admin tools,services/logistics,pre,34
+ai/authorship,institution response,pre,33
+belonging/identity,mental/social,pre,31
+belonging/identity,services/logistics,pre,31
+ai/authorship,platform/admin tools,pre,29
+aid and basic needs,food/transit,pre,27
+belonging/identity,exam surveillance,pre,26
+exam surveillance,trust/moderation/peer repair,pre,26
+belonging/identity,platform/admin tools,pre,25
+mental/social,trust/moderation/peer repair,pre,24
+aid and basic needs,trust/moderation/peer repair,pre,23
+food/transit,platform/admin tools,pre,23
+aid and basic needs,mental/social,pre,22
+institution response,safety/security/conflict,pre,22
+safety/security/conflict,trust/moderation/peer repair,pre,22
+course modality,labor/austerity,pre,21
+housing/facilities,labor/austerity,pre,21
+accessibility/accommodations,institution response,pre,20
+mental/social,platform/admin tools,pre,20
+ai/authorship,housing/facilities,pre,19
+platform/admin tools,trust/moderation/peer repair,pre,19
+accessibility/accommodations,course modality,pre,18
+aid and basic needs,belonging/identity,pre,18
+food/transit,trust/moderation/peer repair,pre,18
+ai/authorship,food/transit,pre,17
+campus climate/religion,food/transit,pre,16
+course modality,peer networks/group chats,pre,16
+services/logistics,trust/moderation/peer repair,pre,16
+accessibility/accommodations,housing/facilities,pre,15
+aid and basic needs,exam surveillance,pre,15
+mental/social,peer networks/group chats,pre,13
+accessibility/accommodations,exam surveillance,pre,12
+belonging/identity,trust/moderation/peer repair,pre,12
+campus climate/religion,housing/facilities,pre,12
+exam surveillance,health policy/access,pre,12
+campus climate/religion,course modality,pre,11
+food/transit,labor/austerity,pre,11
+accessibility/accommodations,advising/registration,pre,10
+accessibility/accommodations,mental/social,pre,10
+ai/authorship,exam surveillance,pre,10
+campus climate/religion,institution response,pre,10
+campus climate/religion,mental/social,pre,10
+course modality,health policy/access,pre,10
+course modality,safety/security/conflict,pre,10
+health policy/access,institution response,pre,10
+housing/facilities,safety/security/conflict,pre,10
+belonging/identity,campus climate/religion,pre,9
+accessibility/accommodations,food/transit,pre,8
+accessibility/accommodations,trust/moderation/peer repair,pre,8
+exam surveillance,labor/austerity,pre,8
+safety/security/conflict,services/logistics,pre,8
+accessibility/accommodations,services/logistics,pre,7
+advising/registration,labor/austerity,pre,7
+ai/authorship,aid and basic needs,pre,7
+ai/authorship,services/logistics,pre,7
+health policy/access,housing/facilities,pre,7
+institution response,peer networks/group chats,pre,7
+labor/austerity,services/logistics,pre,7
+ai/authorship,belonging/identity,pre,6
+food/transit,safety/security/conflict,pre,6
+health policy/access,mental/social,pre,6
+labor/austerity,mental/social,pre,6
+mental/social,safety/security/conflict,pre,6
+accessibility/accommodations,aid and basic needs,pre,5
+belonging/identity,health policy/access,pre,5
+food/transit,peer networks/group chats,pre,5
+housing/facilities,peer networks/group chats,pre,5
+platform/admin tools,safety/security/conflict,pre,5
+accessibility/accommodations,belonging/identity,pre,4
+advising/registration,safety/security/conflict,pre,4
+ai/authorship,labor/austerity,pre,4
+ai/authorship,mental/social,pre,4
+belonging/identity,labor/austerity,pre,4
+food/transit,health policy/access,pre,4
+advising/registration,campus climate/religion,pre,3
+advising/registration,health policy/access,pre,3
+ai/authorship,trust/moderation/peer repair,pre,3
+aid and basic needs,campus climate/religion,pre,3
+aid and basic needs,health policy/access,pre,3
+belonging/identity,safety/security/conflict,pre,3
+campus climate/religion,trust/moderation/peer repair,pre,3
+health policy/access,labor/austerity,pre,3
+labor/austerity,peer networks/group chats,pre,3
+labor/austerity,trust/moderation/peer repair,pre,3
+accessibility/accommodations,platform/admin tools,pre,2
+advising/registration,peer networks/group chats,pre,2
+aid and basic needs,labor/austerity,pre,2
+aid and basic needs,safety/security/conflict,pre,2
+campus climate/religion,exam surveillance,pre,2
+campus climate/religion,safety/security/conflict,pre,2
+campus climate/religion,services/logistics,pre,2
+exam surveillance,peer networks/group chats,pre,2
+exam surveillance,safety/security/conflict,pre,2
+health policy/access,platform/admin tools,pre,2
+labor/austerity,platform/admin tools,pre,2
+accessibility/accommodations,campus climate/religion,pre,1
+accessibility/accommodations,labor/austerity,pre,1
+accessibility/accommodations,safety/security/conflict,pre,1
+ai/authorship,health policy/access,pre,1
+ai/authorship,peer networks/group chats,pre,1
+ai/authorship,safety/security/conflict,pre,1
+belonging/identity,peer networks/group chats,pre,1
+campus climate/religion,health policy/access,pre,1
+campus climate/religion,peer networks/group chats,pre,1
+campus climate/religion,platform/admin tools,pre,1
+health policy/access,safety/security/conflict,pre,1
+health policy/access,services/logistics,pre,1
+health policy/access,trust/moderation/peer repair,pre,1
+peer networks/group chats,platform/admin tools,pre,1
+peer networks/group chats,trust/moderation/peer repair,pre,1
