@@ -1,0 +1,238 @@
+:root{
+  --paper:#faf8f3;
+  --ink:#1a1a1a;
+  --muted:#6f6a60;
+  --rule:#d9d3c4;
+  --accent:#7a2e2e;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --serif:"Iowan Old Style","Charter","Source Serif Pro",Charter,Georgia,Cambria,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:18px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  padding:40px 24px 64px;
+}
+article,main,.preface{max-width:38rem;margin:0 auto}
+h1{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(28px,3.4vw,36px);
+  line-height:1.18;
+  letter-spacing:-0.01em;
+  margin:0 0 4px;
+}
+h2{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(20px,2.4vw,24px);
+  line-height:1.25;
+  letter-spacing:-0.005em;
+  margin:40px 0 12px;
+}
+p{margin:0 0 16px;hyphens:auto}
+em{font-style:italic}
+strong{font-weight:600}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .15s ease}
+a:hover{border-bottom-color:var(--accent)}
+.mono{font-family:var(--mono);font-size:.86em}
+.year-chip{
+  font-family:var(--mono);
+  letter-spacing:.22em;
+  font-size:.78rem;
+  color:var(--muted);
+  text-transform:uppercase;
+  margin:0 0 8px;
+}
+.meta{
+  color:var(--muted);
+  font-size:.92rem;
+  margin:10px 0 30px;
+  font-style:italic;
+}
+.meta .subs{font-family:var(--mono);font-style:normal;font-size:.78rem;letter-spacing:.04em}
+.meta .sep{display:inline-block;margin:0 .5em;color:var(--rule)}
+.evidence{
+  border-top:1px solid var(--rule);
+  margin-top:32px;
+  padding-top:14px;
+  font-size:.86rem;
+  color:var(--muted);
+  font-family:var(--mono);
+  line-height:1.55;
+}
+.evidence strong{color:var(--ink);font-weight:600;font-family:var(--serif);font-size:1.05em}
+nav.crumbs{
+  font-size:.82rem;
+  color:var(--muted);
+  margin:0 auto 28px;
+  max-width:38rem;
+  letter-spacing:.04em;
+}
+nav.crumbs a{color:var(--muted)}
+nav.pager{
+  display:flex;
+  justify-content:space-between;
+  gap:24px;
+  margin-top:56px;
+  padding-top:24px;
+  border-top:1px solid var(--rule);
+  font-size:.92rem;
+}
+nav.pager a{display:block;color:var(--ink);max-width:46%;border:none}
+nav.pager a:hover .pager-title{border-bottom:1px solid var(--accent)}
+nav.pager .pager-label{
+  display:block;
+  font-family:var(--mono);
+  font-size:.72rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:6px;
+}
+nav.pager .pager-next{text-align:right}
+nav.pager .pager-title{font-style:italic;color:var(--ink)}
+ol.vlist{list-style:none;padding:0;margin:24px 0 8px;border-top:1px solid var(--rule)}
+ol.vlist li{
+  padding:18px 0;
+  border-bottom:1px solid var(--rule);
+}
+ol.vlist a{
+  display:flex;
+  gap:20px;
+  align-items:baseline;
+  color:var(--ink);
+  flex-wrap:wrap;
+  border:none;
+}
+ol.vlist a:hover .title{border-bottom:1px solid var(--accent)}
+ol.vlist .yr{
+  font-family:var(--mono);
+  font-weight:600;
+  color:var(--muted);
+  min-width:4.5ch;
+  font-size:.92rem;
+}
+ol.vlist .title{font-size:1.05rem;font-style:italic}
+ol.vlist .subs{
+  font-family:var(--mono);
+  font-size:.72rem;
+  color:var(--muted);
+  letter-spacing:.04em;
+  flex-basis:100%;
+  padding-left:calc(4.5ch + 20px);
+}
+.read-all-link{
+  display:inline-block;
+  margin:8px 0 0;
+  font-family:var(--mono);
+  font-size:.82rem;
+  letter-spacing:.04em;
+  color:var(--accent);
+  border-bottom:1px solid var(--rule);
+  padding-bottom:2px;
+}
+.read-all-link:hover{border-bottom-color:var(--accent)}
+.subtitle{
+  color:var(--muted);
+  font-style:italic;
+  font-size:1rem;
+  margin:0 0 32px;
+}
+footer{
+  max-width:38rem;
+  margin:80px auto 0;
+  padding-top:18px;
+  border-top:1px solid var(--rule);
+  font-size:.78rem;
+  font-family:var(--mono);
+  letter-spacing:.04em;
+  color:var(--muted);
+}
+footer a{color:var(--muted);border:none}
+footer a:hover{color:var(--ink);border:none}
+
+/* ===== Single-page (all.html) + minimalist timeline ===== */
+body.allpage{padding:0}
+.timeline{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:var(--paper);
+  border-bottom:1px solid var(--rule);
+  padding:16px 24px 14px;
+}
+.timeline-inner{max-width:60rem;margin:0 auto}
+.timeline-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  margin-bottom:10px;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.timeline-head h1{
+  font-size:clamp(15px,1.6vw,17px);
+  margin:0;
+  font-weight:600;
+  letter-spacing:-0.005em;
+}
+.timeline-head .crumbs{
+  font-family:var(--mono);
+  font-size:.72rem;
+  letter-spacing:.06em;
+  color:var(--muted);
+}
+.timeline-head .crumbs a{color:var(--muted);border:none}
+.timeline-head .crumbs a:hover{color:var(--ink)}
+.timeline-track{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  justify-content:space-between;
+  gap:4px;
+  flex-wrap:wrap;
+}
+.timeline-track li{flex:1 1 0;text-align:center;min-width:3rem}
+.timeline-track a{
+  display:inline-block;
+  padding:6px 4px 8px;
+  font-family:var(--mono);
+  font-size:.78rem;
+  letter-spacing:.04em;
+  color:var(--muted);
+  border:none;
+  border-bottom:2px solid transparent;
+  transition:color .15s ease,border-color .15s ease;
+  cursor:pointer;
+}
+.timeline-track a:hover{color:var(--ink)}
+.timeline-track a.visited{color:var(--ink)}
+.timeline-track a.active{
+  color:var(--accent);
+  border-bottom-color:var(--accent);
+  font-weight:600;
+}
+.allpage main{max-width:38rem;margin:0 auto;padding:48px 24px 24px}
+.allpage .preface{max-width:38rem;margin:0 auto;padding:32px 24px 0}
+.allpage .preface h2{margin-top:24px}
+.year-vignette{padding:64px 0 8px;border-top:1px solid var(--rule)}
+.year-vignette:first-of-type{border-top:none;padding-top:24px}
+.year-vignette h2{margin:6px 0 0;font-size:clamp(24px,3vw,30px);font-weight:600}
+.year-vignette .meta{margin:12px 0 26px}
+@media (max-width:680px){
+  body{padding:24px 20px 56px}
+  article,main,.preface,nav.crumbs,footer{max-width:none}
+  .timeline{padding:12px 16px 10px}
+  .timeline-track{gap:2px}
+  .timeline-track a{font-size:.72rem;padding:5px 2px 7px}
+  .allpage main{padding:32px 20px 24px}
+  .allpage .preface{padding:24px 20px 0}
+}

@@ -1,0 +1,226 @@
+bucket,term,pre_records,post_records,strict_zero_before,baseline_median_per_10k,peak_period,peak_period_start,peak_records,peak_per_10k,peak_to_baseline_ratio
+Public health and campus access,COVID,0,1891,True,0.0,2021Q3,2021-07-01,210,310.33,
+Remote instruction and course modality,Zoom,0,1405,True,0.0,2020Q3,2020-07-01,139,157.169,
+"Grading, relief, and basic needs",CR/NC,0,171,True,0.0,2020Q4,2020-10-01,88,97.529,
+Administrative and platform infrastructure,Brightspace,0,847,True,0.0,2025Q1,2025-01-01,286,95.283,
+Public health and campus access,pandemic,0,745,True,0.0,2020Q2,2020-04-01,66,81.281,
+"Grading, relief, and basic needs",ARPA,0,162,True,0.0,2022Q1,2022-01-01,79,66.437,
+Administrative and platform infrastructure,Schedule Builder,0,984,True,0.0,2022Q2,2022-04-01,59,63.135,
+"Safety, security, and public conflict",Palestine/Palestinian,0,199,True,0.0,2023Q4,2023-10-01,59,57.016,
+"Food, transit, and commuting",OMNY,0,86,True,0.0,2025Q4,2025-10-01,22,50.045,
+Remote instruction and course modality,distance learning,0,76,True,0.0,2020Q2,2020-04-01,34,41.872,
+Later culture and method controls,OPM,0,351,True,0.0,2022Q4,2022-10-01,39,41.279,
+Later culture and method controls,rad tech,0,455,True,0.0,2024Q1,2024-01-01,53,41.143,
+"Safety, security, and public conflict",Hamas,0,91,True,0.0,2023Q4,2023-10-01,42,40.588,
+"Grading, relief, and basic needs",HEERF,0,49,True,0.0,2021Q4,2021-10-01,24,35.414,
+Public health and campus access,Cleared4,0,88,True,0.0,2022Q1,2022-01-01,40,33.639,
+Remote instruction and course modality,synchronous,0,324,True,0.0,2021Q2,2021-04-01,23,30.371,
+"AI, authorship, and educational technology",ChatGPT/GPT,0,231,True,0.0,2025Q4,2025-10-01,13,29.572,
+Remote exams and surveillance,LockDown Browser,0,75,True,0.0,2025Q4,2025-10-01,13,29.572,
+Later culture and method controls,HESI,0,273,True,0.0,2023Q4,2023-10-01,29,28.025,
+Administrative and platform infrastructure,CUNY Global Search,0,157,True,0.0,2026Q1,2026-01-01,2,23.041,
+Later culture and method controls,am I cooked,0,116,True,0.0,2026Q1,2026-01-01,2,23.041,
+Remote exams and surveillance,Proctorio,0,58,True,0.0,2020Q3,2020-07-01,18,20.353,
+Public health and campus access,quarantine,0,81,True,0.0,2020Q2,2020-04-01,16,19.704,
+Administrative and platform infrastructure,Transfer Explorer,0,218,True,0.0,2023Q2,2023-04-01,18,19.485,
+Remote instruction and course modality,camera on,0,80,True,0.0,2021Q1,2021-01-01,15,18.507,
+"Safety, security, and public conflict",Israeli,0,61,True,0.0,2023Q4,2023-10-01,18,17.395,
+"Grading, relief, and basic needs",CARES Act,0,26,True,0.0,2020Q2,2020-04-01,14,17.241,
+Public health and campus access,social distancing,0,54,True,0.0,2020Q2,2020-04-01,13,16.01,
+"Labor, underfunding, and austerity",layoff(s),0,77,True,0.0,2020Q2,2020-04-01,11,13.547,
+"Safety, security, and public conflict",genocide,0,90,True,0.0,2023Q4,2023-10-01,12,11.596,
+Administrative and platform infrastructure,login.cuny.edu,0,78,True,0.0,2026Q1,2026-01-01,1,11.521,
+Mental health and social strain,burnout,0,57,True,0.0,2026Q1,2026-01-01,1,11.521,
+Remote instruction and course modality,HyFlex,0,18,True,0.0,2026Q1,2026-01-01,1,11.521,
+"Advising, registration, transfer, and gateway courses",pre-nursing,0,114,True,0.0,2021Q2,2021-04-01,8,10.564,
+Public health and campus access,PCR,0,21,True,0.0,2021Q4,2021-10-01,7,10.329,
+"Safety, security, and public conflict",phishing,0,67,True,0.0,2021Q1,2021-01-01,8,9.87,
+"Campus climate, religion, and public identity",antisemitism/antisemitic,0,53,True,0.0,2023Q4,2023-10-01,10,9.664,
+"Grading, relief, and basic needs",emergency grant(s),0,57,True,0.0,2020Q2,2020-04-01,7,8.621,
+Later culture and method controls,TikTok,0,94,True,0.0,2022Q4,2022-10-01,8,8.467,
+Administrative and platform infrastructure,Office 365,0,77,True,0.0,2020Q3,2020-07-01,7,7.915,
+"AI, authorship, and educational technology",AI detector(s),0,30,True,0.0,2025Q4,2025-10-01,3,6.824,
+"Campus climate, religion, and public identity",encampment,0,11,True,0.0,2024Q2,2024-04-01,10,6.664,
+Public health and campus access,campus access,0,20,True,0.0,2022Q1,2022-01-01,6,5.046,
+"Campus climate, religion, and public identity",prayer room,0,13,True,0.0,2022Q1,2022-01-01,6,5.046,
+Mental health and social strain,looking for friends,0,56,True,0.0,2023Q1,2023-01-01,5,4.651,
+"AI, authorship, and educational technology",AI accusation,0,8,True,0.0,2025Q4,2025-10-01,2,4.55,
+Public health and campus access,return to campus,0,17,True,0.0,2022Q1,2022-01-01,5,4.205,
+Remote exams and surveillance,Respondus,0,10,True,0.0,2020Q3,2020-07-01,3,3.392,
+Administrative and platform infrastructure,Microsoft Teams,0,9,True,0.0,2020Q3,2020-07-01,3,3.392,
+"Labor, underfunding, and austerity",hiring freeze,0,11,True,0.0,2023Q2,2023-04-01,3,3.247,
+"Campus climate, religion, and public identity",free speech,0,19,True,0.0,2025Q1,2025-01-01,9,2.998,
+Remote exams and surveillance,Turnitin,0,23,True,0.0,2021Q4,2021-10-01,2,2.951,
+Material conditions and housing,mold,0,18,True,0.0,2025Q3,2025-07-01,3,2.703,
+Material conditions and housing,pest(s),0,12,True,0.0,2025Q3,2025-07-01,3,2.703,
+"AI, authorship, and educational technology",AI-generated/AI-written,0,19,True,0.0,2025Q4,2025-10-01,1,2.275,
+"AI, authorship, and educational technology",GPTZero,0,7,True,0.0,2025Q4,2025-10-01,1,2.275,
+"AI, authorship, and educational technology",Gemini/Bard,0,3,True,0.0,2025Q4,2025-10-01,1,2.275,
+Material conditions and housing,silverfish,0,4,True,0.0,2023Q2,2023-04-01,2,2.165,
+"AI, authorship, and educational technology",hallucination,0,5,True,0.0,2020Q1,2020-01-01,1,2.016,
+"Accessibility, disability, and accommodations",ASL,0,11,True,0.0,2023Q4,2023-10-01,2,1.933,
+"AI, authorship, and educational technology",Claude,0,5,True,0.0,2023Q4,2023-10-01,2,1.933,
+"AI, authorship, and educational technology",OpenAI,0,2,True,0.0,2023Q4,2023-10-01,2,1.933,
+"Grading, relief, and basic needs",housing insecurity,0,2,True,0.0,2021Q3,2021-07-01,1,1.478,
+"Campus climate, religion, and public identity",Islamophobia/Islamophobic,0,7,True,0.0,2025Q2,2025-04-01,4,1.456,
+"Campus climate, religion, and public identity",divest/divestment,0,8,True,0.0,2024Q2,2024-04-01,2,1.333,
+"Grading, relief, and basic needs",EBT,0,8,True,0.0,2021Q2,2021-04-01,1,1.32,
+"AI, authorship, and educational technology",QuillBot,0,3,True,0.0,2024Q4,2024-10-01,3,1.286,
+"Accessibility, disability, and accommodations",extended time,0,8,True,0.0,2020Q2,2020-04-01,1,1.232,
+"Advising, registration, transfer, and gateway courses",gateway course(s),0,2,True,0.0,2020Q4,2020-10-01,1,1.108,
+"AI, authorship, and educational technology",large language model/LLM,0,3,True,0.0,2023Q4,2023-10-01,1,0.966,
+"AI, authorship, and educational technology",prompt engineering,0,1,True,0.0,2023Q4,2023-10-01,1,0.966,
+"Accessibility, disability, and accommodations",testing accommodation(s),0,1,True,0.0,2023Q4,2023-10-01,1,0.966,
+"AI, authorship, and educational technology",AI essay/paper,0,1,True,0.0,2023Q1,2023-01-01,1,0.93,
+"AI, authorship, and educational technology",Copilot,0,3,True,0.0,2025Q3,2025-07-01,1,0.901,
+Material conditions and housing,black mold,0,3,True,0.0,2024Q2,2024-04-01,1,0.666,
+"AI, authorship, and educational technology",generative AI,0,3,True,0.0,2024Q4,2024-10-01,1,0.429,
+Material conditions and housing,vermin,0,2,True,0.0,2024Q4,2024-10-01,1,0.429,
+"AI, authorship, and educational technology",AI policy/syllabus,0,1,True,0.0,2024Q4,2024-10-01,1,0.429,
+Public health and campus access,vaccine/vaccination,1,1393,False,81.967,2021Q3,2021-07-01,379,560.071,6.833
+Administrative and platform infrastructure,CUNYfirst,419,5273,False,225.381,2020Q3,2020-07-01,274,309.815,1.375
+"Advising, registration, transfer, and gateway courses",advisor/advising,284,6034,False,151.246,2023Q2,2023-04-01,270,292.271,1.932
+"Advising, registration, transfer, and gateway courses",registration,409,5014,False,196.078,2020Q4,2020-10-01,261,289.261,1.475
+"Advising, registration, transfer, and gateway courses",enroll/enrollment,337,5787,False,145.631,2026Q1,2026-01-01,25,288.018,1.978
+Campus services and daily logistics,campus tour/orientation,132,1377,False,98.039,2026Q1,2026-01-01,21,241.935,2.468
+Public health and campus access,booster,2,424,False,25.806,2022Q1,2022-01-01,280,235.472,9.125
+Campus services and daily logistics,library,224,2344,False,120.706,2021Q3,2021-07-01,132,195.064,1.616
+"Grading, relief, and basic needs",disburse/disbursement,55,2087,False,21.851,2024Q3,2024-07-01,453,189.097,8.654
+"Advising, registration, transfer, and gateway courses",waitlist,97,2127,False,55.559,2026Q1,2026-01-01,16,184.332,3.318
+"Advising, registration, transfer, and gateway courses",calculus,403,3209,False,217.972,2025Q2,2025-04-01,506,184.154,0.845
+Remote instruction and course modality,hybrid,37,857,False,21.459,2021Q3,2021-07-01,114,168.465,7.851
+Public health and campus access,mask/masks,4,415,False,5.248,2022Q1,2022-01-01,187,157.262,29.966
+Remote instruction and course modality,online class/classes,82,1389,False,39.761,2021Q3,2021-07-01,100,147.776,3.717
+Administrative and platform infrastructure,Blackboard,83,1335,False,57.471,2020Q3,2020-07-01,128,144.731,2.518
+Public health and campus access,mandate,3,320,False,6.627,2022Q1,2022-01-01,170,142.965,21.573
+Remote instruction and course modality,in-person classes,3,614,False,3.467,2021Q3,2021-07-01,96,141.865,40.919
+Public health and campus access,coronavirus,5,244,False,10.081,2020Q1,2020-01-01,66,133.065,13.2
+Administrative and platform infrastructure,DegreeWorks,108,1856,False,58.824,2025Q4,2025-10-01,53,120.564,2.05
+Administrative and platform infrastructure,ePermit/ePermitting,186,1828,False,65.78,2023Q2,2023-04-01,111,120.156,1.827
+Remote exams and surveillance,cheating,116,1053,False,55.479,2020Q2,2020-04-01,95,116.995,2.109
+"Trust, moderation, scams, and peer repair",verified/verification,28,770,False,28.736,2020Q3,2020-07-01,99,111.94,3.895
+"Food, transit, and commuting",commute/commuting,171,2134,False,133.333,2025Q2,2025-04-01,285,103.723,0.778
+Campus services and daily logistics,bursar,64,1187,False,47.787,2023Q3,2023-07-01,85,98.814,2.068
+Remote instruction and course modality,asynchronous/async,1,1185,False,2.703,2026Q1,2026-01-01,8,92.166,34.098
+Administrative and platform infrastructure,MFA,1,170,False,129.87,2025Q3,2025-07-01,96,86.51,0.666
+Mental health and social strain,stress/stressed,101,1425,False,62.278,2025Q4,2025-10-01,36,81.893,1.315
+Campus services and daily logistics,financial aid office,61,1087,False,31.797,2024Q3,2024-07-01,195,81.399,2.56
+"AI, authorship, and educational technology",artificial intelligence/AI,9,424,False,14.576,2026Q1,2026-01-01,7,80.645,5.533
+"Advising, registration, transfer, and gateway courses",math placement,45,660,False,65.198,2024Q2,2024-04-01,115,76.636,1.175
+Material conditions and housing,housing,27,767,False,25.069,2026Q1,2026-01-01,6,69.124,2.757
+Campus services and daily logistics,registrar,121,1357,False,85.837,2024Q1,2024-01-01,89,69.089,0.805
+Student group chats and peer networks,Discord,52,723,False,24.324,2023Q3,2023-07-01,58,67.426,2.772
+Remote instruction and course modality,remote,4,609,False,3.467,2022Q1,2022-01-01,78,65.596,18.92
+Material conditions and housing,elevator(s),58,581,False,28.736,2022Q3,2022-07-01,58,60.663,2.111
+Material conditions and housing,dorm/dorming,102,1118,False,165.402,2022Q2,2022-04-01,56,59.925,0.362
+"International, immigration, multilingual, race, gender, and belonging",international student(s),30,838,False,24.331,2023Q4,2023-10-01,62,59.915,2.462
+"Safety, security, and public conflict",scam(s),21,889,False,17.718,2021Q1,2021-01-01,48,59.223,3.342
+"Grading, relief, and basic needs",credit/no credit,3,110,False,67.568,2020Q2,2020-04-01,48,59.113,0.875
+Campus services and daily logistics,ID card,13,267,False,8.897,2021Q3,2021-07-01,40,59.11,6.644
+"Safety, security, and public conflict",protest(s),10,215,False,6.627,2026Q1,2026-01-01,5,57.604,8.692
+Mental health and social strain,make friends,76,822,False,56.496,2023Q3,2023-07-01,48,55.801,0.988
+Remote exams and surveillance,proctored/proctoring,4,217,False,6.278,2020Q4,2020-10-01,47,52.089,8.297
+Administrative and platform infrastructure,Navigate,7,593,False,3.529,2022Q3,2022-07-01,46,48.112,13.633
+"Trust, moderation, scams, and peer repair",moderator/mods,25,112,False,17.643,2026Q1,2026-01-01,4,46.083,2.612
+"Labor, underfunding, and austerity",adjunct(s),36,308,False,26.69,2020Q2,2020-04-01,37,45.567,1.707
+Student group chats and peer networks,group chat/groupchat,8,454,False,5.248,2021Q1,2021-01-01,35,43.183,8.228
+"Food, transit, and commuting",train,49,717,False,55.243,2022Q1,2022-01-01,51,42.89,0.776
+Public health and campus access,lockdown,1,155,False,4.448,2025Q4,2025-10-01,18,40.946,9.205
+Administrative and platform infrastructure,FACTS,27,451,False,13.384,2022Q3,2022-07-01,39,40.791,3.048
+Material conditions and housing,Wi-Fi/wifi,67,401,False,48.649,2025Q3,2025-07-01,42,37.848,0.778
+"Trust, moderation, scams, and peer repair",please help,41,486,False,24.331,2025Q4,2025-10-01,16,36.397,1.496
+Public health and campus access,reopening,3,127,False,4.448,2020Q2,2020-04-01,29,35.714,8.029
+"Advising, registration, transfer, and gateway courses",transfer credit(s),37,579,False,22.895,2026Q1,2026-01-01,3,34.562,1.51
+Campus services and daily logistics,printing/printer,79,488,False,77.519,2023Q3,2023-07-01,29,33.713,0.435
+"Food, transit, and commuting",parking,67,364,False,68.729,2022Q3,2022-07-01,32,33.469,0.487
+Mental health and social strain,mental health,12,517,False,9.398,2024Q4,2024-10-01,78,33.446,3.559
+"Advising, registration, transfer, and gateway courses",organic chemistry,18,404,False,67.568,2021Q4,2021-10-01,22,32.463,0.48
+Material conditions and housing,bathroom(s),79,437,False,59.942,2025Q3,2025-07-01,35,31.54,0.526
+"International, immigration, multilingual, race, gender, and belonging",OPT/CPT,6,188,False,10.73,2020Q2,2020-04-01,24,29.557,2.755
+"International, immigration, multilingual, race, gender, and belonging",race/racial,19,309,False,12.5,2025Q4,2025-10-01,12,27.298,2.184
+Material conditions and housing,internet,29,307,False,13.514,2022Q3,2022-07-01,25,26.148,1.935
+Campus services and daily logistics,study room(s),4,181,False,7.057,2021Q3,2021-07-01,17,25.122,3.56
+"Grading, relief, and basic needs",pass/fail,2,75,False,79.682,2020Q2,2020-04-01,20,24.631,0.309
+Mental health and social strain,therapy/therapist,10,308,False,10.402,2024Q4,2024-10-01,55,23.584,2.267
+"International, immigration, multilingual, race, gender, and belonging",visa,6,213,False,3.575,2026Q1,2026-01-01,2,23.041,6.444
+"Trust, moderation, scams, and peer repair",unofficial,20,182,False,10.811,2026Q1,2026-01-01,2,23.041,2.131
+"Food, transit, and commuting",cafeteria,34,287,False,28.229,2022Q3,2022-07-01,22,23.01,0.815
+Mental health and social strain,counseling,28,400,False,15.12,2024Q4,2024-10-01,51,21.869,1.446
+Mental health and social strain,anxiety,34,397,False,24.272,2024Q4,2024-10-01,49,21.011,0.866
+"Labor, underfunding, and austerity",budget cut(s),2,75,False,5.405,2020Q2,2020-04-01,17,20.936,3.873
+"Food, transit, and commuting",MTA,15,254,False,15.898,2025Q3,2025-07-01,23,20.726,1.304
+Student group chats and peer networks,WhatsApp,4,266,False,8.065,2025Q4,2025-10-01,9,20.473,2.538
+"Trust, moderation, scams, and peer repair",solved/resolved,24,358,False,19.254,2025Q3,2025-07-01,22,19.825,1.03
+"Accessibility, disability, and accommodations",disability/disabled,6,255,False,8.675,2025Q3,2025-07-01,22,19.825,2.285
+"Trust, moderation, scams, and peer repair",misinformation,1,59,False,3.467,2021Q4,2021-10-01,13,19.183,5.533
+Material conditions and housing,Brookdale,3,172,False,24.331,2023Q3,2023-07-01,16,18.6,0.764
+"Labor, underfunding, and austerity",strike(s),9,65,False,66.948,2020Q2,2020-04-01,15,18.473,0.276
+Student group chats and peer networks,class server,10,133,False,4.24,2020Q1,2020-01-01,9,18.145,4.279
+"Food, transit, and commuting",MetroCard,14,193,False,13.209,2023Q3,2023-07-01,14,16.275,1.232
+"Safety, security, and public conflict",campus security,9,161,False,11.817,2021Q4,2021-10-01,11,16.231,1.374
+Remote exams and surveillance,plagiarism/plagiarize,9,119,False,10.402,2020Q2,2020-04-01,13,16.01,1.539
+"Advising, registration, transfer, and gateway courses",accounting gateway,16,74,False,13.254,2025Q4,2025-10-01,7,15.924,1.201
+"Accessibility, disability, and accommodations",accommodation(s),4,194,False,13.93,2023Q4,2023-10-01,16,15.462,1.11
+"Safety, security, and public conflict",threat(s),6,128,False,5.405,2022Q1,2022-01-01,18,15.137,2.801
+"Food, transit, and commuting",subway,29,240,False,31.797,2022Q2,2022-04-01,14,14.981,0.471
+"Campus climate, religion, and public identity",DEI/diversity/inclusion,19,238,False,16.486,2022Q3,2022-07-01,13,13.597,0.825
+Mental health and social strain,overwhelmed,11,179,False,7.916,2025Q3,2025-07-01,15,13.517,1.708
+"Trust, moderation, scams, and peer repair",PSA,7,83,False,6.627,2021Q3,2021-07-01,9,13.3,2.007
+"Advising, registration, transfer, and gateway courses",major declaration,13,120,False,21.303,2021Q2,2021-04-01,10,13.205,0.62
+Campus services and daily logistics,email account,1,126,False,24.331,2025Q3,2025-07-01,14,12.616,0.519
+"Grading, relief, and basic needs",homeless/homelessness,6,138,False,21.459,2020Q3,2020-07-01,11,12.438,0.58
+"Labor, underfunding, and austerity",over capacity,4,89,False,3.085,2021Q1,2021-01-01,10,12.338,3.999
+"Safety, security, and public conflict",harassment,12,121,False,21.459,2023Q1,2023-01-01,13,12.092,0.563
+Mental health and social strain,lonely,19,141,False,16.135,2025Q1,2025-01-01,36,11.994,0.743
+Mental health and social strain,depression,16,161,False,8.897,2026Q1,2026-01-01,1,11.521,1.295
+Material conditions and housing,kitchen(s),6,98,False,12.903,2026Q1,2026-01-01,1,11.521,0.893
+Material conditions and housing,rat/rats,7,80,False,5.047,2026Q1,2026-01-01,1,11.521,2.283
+Remote exams and surveillance,webcam,3,41,False,4.448,2026Q1,2026-01-01,1,11.521,2.59
+"Grading, relief, and basic needs",financial aid refunds,5,88,False,13.509,2022Q3,2022-07-01,11,11.505,0.852
+"Accessibility, disability, and accommodations",neurodivergent,3,81,False,4.448,2025Q4,2025-10-01,5,11.374,2.557
+"International, immigration, multilingual, race, gender, and belonging",I-20,3,72,False,4.819,2025Q4,2025-10-01,5,11.374,2.36
+Material conditions and housing,bedbug(s),12,38,False,79.523,2023Q2,2023-04-01,10,10.825,0.136
+"Campus climate, religion, and public identity",halal/kosher,17,111,False,123.748,2021Q2,2021-04-01,8,10.564,0.085
+"AI, authorship, and educational technology",prompt/prompting,7,146,False,6.048,2023Q3,2023-07-01,9,10.463,1.73
+"International, immigration, multilingual, race, gender, and belonging",gender,6,100,False,4.467,2021Q3,2021-07-01,7,10.344,2.316
+"Trust, moderation, scams, and peer repair",rumor(s),10,67,False,6.492,2021Q4,2021-10-01,7,10.329,1.591
+Material conditions and housing,maintenance,6,141,False,8.893,2024Q3,2024-07-01,24,10.018,1.126
+"Safety, security, and public conflict",police/NYPD,10,142,False,25.131,2024Q4,2024-10-01,23,9.862,0.392
+"Accessibility, disability, and accommodations",ADA,4,22,False,5.078,2020Q2,2020-04-01,8,9.852,1.94
+Material conditions and housing,Towers,10,109,False,68.729,2025Q2,2025-04-01,27,9.826,0.143
+Material conditions and housing,mice/mouse,2,72,False,40.493,2023Q4,2023-10-01,10,9.664,0.239
+"Food, transit, and commuting",bus,5,82,False,10.73,2022Q1,2022-01-01,11,9.251,0.862
+"International, immigration, multilingual, race, gender, and belonging",belonging,17,113,False,34.364,2025Q4,2025-10-01,4,9.099,0.265
+"Accessibility, disability, and accommodations",accessibility,5,93,False,3.529,2025Q4,2025-10-01,4,9.099,2.578
+"International, immigration, multilingual, race, gender, and belonging",F-1,2,67,False,3.085,2025Q4,2025-10-01,4,9.099,2.949
+"Labor, underfunding, and austerity",PSC,4,57,False,92.695,2020Q3,2020-07-01,8,9.046,0.098
+Mental health and social strain,wellness,3,77,False,46.562,2021Q3,2021-07-01,6,8.867,0.19
+"Labor, underfunding, and austerity",underfunded/underfunding,7,58,False,6.048,2020Q2,2020-04-01,7,8.621,1.425
+"International, immigration, multilingual, race, gender, and belonging",first-gen,1,77,False,3.529,2023Q1,2023-01-01,9,8.371,2.372
+"International, immigration, multilingual, race, gender, and belonging",LGBTQ,2,68,False,63.852,2023Q3,2023-07-01,7,8.138,0.127
+Student group chats and peer networks,study group,17,116,False,15.898,2022Q4,2022-10-01,7,7.409,0.466
+"Grading, relief, and basic needs",SNAP,2,73,False,3.085,2021Q1,2021-01-01,6,7.403,2.4
+Material conditions and housing,air conditioning/AC,7,60,False,13.314,2021Q3,2021-07-01,5,7.389,0.555
+Material conditions and housing,heat/heating,7,83,False,5.753,2025Q4,2025-10-01,3,6.824,1.186
+"International, immigration, multilingual, race, gender, and belonging",immigration,3,71,False,4.537,2023Q4,2023-10-01,7,6.765,1.491
+"International, immigration, multilingual, race, gender, and belonging",multilingual/ESL,2,73,False,12.081,2024Q2,2024-04-01,10,6.664,0.552
+"Safety, security, and public conflict",assault,4,47,False,163.934,2024Q3,2024-07-01,14,5.844,0.036
+Material conditions and housing,roach/roaches/cockroach,1,43,False,133.333,2021Q2,2021-04-01,4,5.282,0.04
+"Trust, moderation, scams, and peer repair",beware,7,60,False,25.069,2021Q1,2021-01-01,4,4.935,0.197
+Remote exams and surveillance,academic integrity,3,44,False,3.529,2021Q1,2021-01-01,4,4.935,1.398
+"Grading, relief, and basic needs",food pantry,2,47,False,15.72,2025Q4,2025-10-01,2,4.55,0.289
+"Accessibility, disability, and accommodations",SDS/OSD,1,22,False,2.703,2025Q4,2025-10-01,2,4.55,1.683
+Mental health and social strain,isolation,2,27,False,65.836,2021Q3,2021-07-01,3,4.433,0.067
+Material conditions and housing,leak(s),2,33,False,3.958,2022Q2,2022-04-01,4,4.28,1.081
+"Trust, moderation, scams, and peer repair",megathread,5,22,False,3.989,2020Q1,2020-01-01,2,4.032,1.011
+"Safety, security, and public conflict",hate crime(s),1,11,False,98.039,2020Q1,2020-01-01,2,4.032,0.041
+"Food, transit, and commuting",meal plan,5,31,False,12.903,2021Q2,2021-04-01,3,3.961,0.307
+"Labor, underfunding, and austerity",tuition hike(s),2,8,False,2.359,2020Q2,2020-04-01,3,3.695,1.566
+"International, immigration, multilingual, race, gender, and belonging",undocumented/DACA,2,29,False,8.957,2025Q2,2025-04-01,10,3.639,0.406
+Administrative and platform infrastructure,Duo,1,13,False,3.467,2020Q4,2020-10-01,3,3.325,0.959
+"AI, authorship, and educational technology",Grammarly,1,21,False,3.529,2025Q4,2025-10-01,1,2.275,0.645
+"Labor, underfunding, and austerity",staff shortage(s),1,6,False,4.448,2025Q4,2025-10-01,1,2.275,0.511
+Student group chats and peer networks,GroupMe,3,13,False,4.537,2020Q3,2020-07-01,2,2.261,0.498
+Remote exams and surveillance,SafeAssign,1,7,False,3.467,2023Q2,2023-04-01,2,2.165,0.624
+"Safety, security, and public conflict",Asian hate,1,2,False,2.016,2021Q2,2021-04-01,1,1.32,0.655
+"Food, transit, and commuting",food insecurity,1,3,False,4.448,2021Q1,2021-01-01,1,1.234,0.277

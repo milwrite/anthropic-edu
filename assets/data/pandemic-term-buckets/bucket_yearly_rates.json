@@ -1,0 +1,2218 @@
+[
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 416,
+    "records_per_10k": 24.038
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 3845,
+    "records_per_10k": 18.205
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 11666,
+    "records_per_10k": 5.143
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 21,
+    "total_records": 30947,
+    "records_per_10k": 6.786
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 30947,
+    "records_per_10k": 0.969
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 26,
+    "total_records": 29222,
+    "records_per_10k": 8.897
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 32,
+    "total_records": 40245,
+    "records_per_10k": 7.951
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 94,
+    "total_records": 38939,
+    "records_per_10k": 24.14
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 234,
+    "total_records": 75165,
+    "records_per_10k": 31.132
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 376,
+    "total_records": 72986,
+    "records_per_10k": 51.517
+  },
+  {
+    "bucket": "AI, authorship, and educational technology",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 7,
+    "total_records": 868,
+    "records_per_10k": 80.645
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 326,
+    "records_per_10k": 30.675
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 262,
+    "records_per_10k": 38.168
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 1516,
+    "records_per_10k": 19.789
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 3845,
+    "records_per_10k": 7.802
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 9,
+    "total_records": 11666,
+    "records_per_10k": 7.715
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 31,
+    "total_records": 30947,
+    "records_per_10k": 10.017
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 30947,
+    "records_per_10k": 0.323
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 40,
+    "total_records": 29222,
+    "records_per_10k": 13.688
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 64,
+    "total_records": 40245,
+    "records_per_10k": 15.903
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 60,
+    "total_records": 38939,
+    "records_per_10k": 15.409
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 166,
+    "total_records": 75165,
+    "records_per_10k": 22.085
+  },
+  {
+    "bucket": "Accessibility, disability, and accommodations",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 196,
+    "total_records": 72986,
+    "records_per_10k": 26.854
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 9,
+    "total_records": 203,
+    "records_per_10k": 443.35
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 9,
+    "total_records": 326,
+    "records_per_10k": 276.074
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 262,
+    "records_per_10k": 229.008
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 8,
+    "total_records": 421,
+    "records_per_10k": 190.024
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 10,
+    "total_records": 291,
+    "records_per_10k": 343.643
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 14,
+    "total_records": 416,
+    "records_per_10k": 336.538
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 49,
+    "total_records": 1516,
+    "records_per_10k": 323.219
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 125,
+    "total_records": 3845,
+    "records_per_10k": 325.098
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 472,
+    "total_records": 11666,
+    "records_per_10k": 404.595
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 1468,
+    "total_records": 30947,
+    "records_per_10k": 474.359
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 91,
+    "total_records": 30947,
+    "records_per_10k": 29.405
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 1336,
+    "total_records": 29222,
+    "records_per_10k": 457.19
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 1676,
+    "total_records": 40245,
+    "records_per_10k": 416.449
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 1562,
+    "total_records": 38939,
+    "records_per_10k": 401.14
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 3177,
+    "total_records": 75165,
+    "records_per_10k": 422.67
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 3207,
+    "total_records": 72986,
+    "records_per_10k": 439.399
+  },
+  {
+    "bucket": "Administrative and platform infrastructure",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 31,
+    "total_records": 868,
+    "records_per_10k": 357.143
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 203,
+    "records_per_10k": 344.828
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 15,
+    "total_records": 326,
+    "records_per_10k": 460.123
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 13,
+    "total_records": 262,
+    "records_per_10k": 496.183
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 32,
+    "total_records": 421,
+    "records_per_10k": 760.095
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 33,
+    "total_records": 291,
+    "records_per_10k": 1134.021
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 42,
+    "total_records": 416,
+    "records_per_10k": 1009.615
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 131,
+    "total_records": 1516,
+    "records_per_10k": 864.116
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 294,
+    "total_records": 3845,
+    "records_per_10k": 764.629
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 799,
+    "total_records": 11666,
+    "records_per_10k": 684.896
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 2136,
+    "total_records": 30947,
+    "records_per_10k": 690.212
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 133,
+    "total_records": 30947,
+    "records_per_10k": 42.977
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 2155,
+    "total_records": 29222,
+    "records_per_10k": 737.458
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 2534,
+    "total_records": 40245,
+    "records_per_10k": 629.643
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 2934,
+    "total_records": 38939,
+    "records_per_10k": 753.486
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 5746,
+    "total_records": 75165,
+    "records_per_10k": 764.452
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 5637,
+    "total_records": 72986,
+    "records_per_10k": 772.34
+  },
+  {
+    "bucket": "Advising, registration, transfer, and gateway courses",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 65,
+    "total_records": 868,
+    "records_per_10k": 748.848
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 203,
+    "records_per_10k": 98.522
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 326,
+    "records_per_10k": 92.025
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 421,
+    "records_per_10k": 71.259
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 291,
+    "records_per_10k": 34.364
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 4,
+    "total_records": 416,
+    "records_per_10k": 96.154
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 1516,
+    "records_per_10k": 13.193
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 4,
+    "total_records": 3845,
+    "records_per_10k": 10.403
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 15,
+    "total_records": 11666,
+    "records_per_10k": 12.858
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 22,
+    "total_records": 30947,
+    "records_per_10k": 7.109
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 30947,
+    "records_per_10k": 0.646
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 32,
+    "total_records": 29222,
+    "records_per_10k": 10.951
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 73,
+    "total_records": 40245,
+    "records_per_10k": 18.139
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 56,
+    "total_records": 38939,
+    "records_per_10k": 14.381
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 127,
+    "total_records": 75165,
+    "records_per_10k": 16.896
+  },
+  {
+    "bucket": "Campus climate, religion, and public identity",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 148,
+    "total_records": 72986,
+    "records_per_10k": 20.278
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 9,
+    "total_records": 203,
+    "records_per_10k": 443.35
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 13,
+    "total_records": 326,
+    "records_per_10k": 398.773
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 262,
+    "records_per_10k": 267.176
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 17,
+    "total_records": 421,
+    "records_per_10k": 403.8
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 16,
+    "total_records": 291,
+    "records_per_10k": 549.828
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 14,
+    "total_records": 416,
+    "records_per_10k": 336.538
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 54,
+    "total_records": 1516,
+    "records_per_10k": 356.201
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 129,
+    "total_records": 3845,
+    "records_per_10k": 335.501
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 321,
+    "total_records": 11666,
+    "records_per_10k": 275.159
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 600,
+    "total_records": 30947,
+    "records_per_10k": 193.88
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 69,
+    "total_records": 30947,
+    "records_per_10k": 22.296
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 777,
+    "total_records": 29222,
+    "records_per_10k": 265.896
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 1201,
+    "total_records": 40245,
+    "records_per_10k": 298.422
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 1185,
+    "total_records": 38939,
+    "records_per_10k": 304.322
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 2190,
+    "total_records": 75165,
+    "records_per_10k": 291.359
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 1935,
+    "total_records": 72986,
+    "records_per_10k": 265.119
+  },
+  {
+    "bucket": "Campus services and daily logistics",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 35,
+    "total_records": 868,
+    "records_per_10k": 403.226
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 203,
+    "records_per_10k": 295.567
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 12,
+    "total_records": 326,
+    "records_per_10k": 368.098
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 8,
+    "total_records": 262,
+    "records_per_10k": 305.344
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 5,
+    "total_records": 421,
+    "records_per_10k": 118.765
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 9,
+    "total_records": 291,
+    "records_per_10k": 309.278
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 16,
+    "total_records": 416,
+    "records_per_10k": 384.615
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 50,
+    "total_records": 1516,
+    "records_per_10k": 329.815
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 73,
+    "total_records": 3845,
+    "records_per_10k": 189.857
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 134,
+    "total_records": 11666,
+    "records_per_10k": 114.864
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 194,
+    "total_records": 30947,
+    "records_per_10k": 62.688
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 36,
+    "total_records": 30947,
+    "records_per_10k": 11.633
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 257,
+    "total_records": 29222,
+    "records_per_10k": 87.947
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 595,
+    "total_records": 40245,
+    "records_per_10k": 147.844
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 530,
+    "total_records": 38939,
+    "records_per_10k": 136.11
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 1130,
+    "total_records": 75165,
+    "records_per_10k": 150.336
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 1188,
+    "total_records": 72986,
+    "records_per_10k": 162.771
+  },
+  {
+    "bucket": "Food, transit, and commuting",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 8,
+    "total_records": 868,
+    "records_per_10k": 92.166
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 262,
+    "records_per_10k": 38.168
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 291,
+    "records_per_10k": 103.093
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 416,
+    "records_per_10k": 48.077
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 9,
+    "total_records": 1516,
+    "records_per_10k": 59.367
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 3845,
+    "records_per_10k": 15.605
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 47,
+    "total_records": 11666,
+    "records_per_10k": 40.288
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 401,
+    "total_records": 30947,
+    "records_per_10k": 129.576
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 30947,
+    "records_per_10k": 2.262
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 259,
+    "total_records": 29222,
+    "records_per_10k": 88.632
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 502,
+    "total_records": 40245,
+    "records_per_10k": 124.736
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 319,
+    "total_records": 38939,
+    "records_per_10k": 81.923
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 788,
+    "total_records": 75165,
+    "records_per_10k": 104.836
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 744,
+    "total_records": 72986,
+    "records_per_10k": 101.937
+  },
+  {
+    "bucket": "Grading, relief, and basic needs",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 2,
+    "total_records": 868,
+    "records_per_10k": 23.041
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 203,
+    "records_per_10k": 98.522
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 326,
+    "records_per_10k": 30.675
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 262,
+    "records_per_10k": 76.336
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 4,
+    "total_records": 421,
+    "records_per_10k": 95.012
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 291,
+    "records_per_10k": 34.364
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 416,
+    "records_per_10k": 24.038
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 1516,
+    "records_per_10k": 39.578
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 13,
+    "total_records": 3845,
+    "records_per_10k": 33.81
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 47,
+    "total_records": 11666,
+    "records_per_10k": 40.288
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 197,
+    "total_records": 30947,
+    "records_per_10k": 63.657
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 11,
+    "total_records": 30947,
+    "records_per_10k": 3.554
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 138,
+    "total_records": 29222,
+    "records_per_10k": 47.225
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 189,
+    "total_records": 40245,
+    "records_per_10k": 46.962
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 258,
+    "total_records": 38939,
+    "records_per_10k": 66.257
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 545,
+    "total_records": 75165,
+    "records_per_10k": 72.507
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 646,
+    "total_records": 72986,
+    "records_per_10k": 88.51
+  },
+  {
+    "bucket": "International, immigration, multilingual, race, gender, and belonging",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 6,
+    "total_records": 868,
+    "records_per_10k": 69.124
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 4,
+    "total_records": 203,
+    "records_per_10k": 197.044
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 5,
+    "total_records": 326,
+    "records_per_10k": 153.374
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 262,
+    "records_per_10k": 76.336
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 421,
+    "records_per_10k": 23.753
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 291,
+    "records_per_10k": 68.729
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 11,
+    "total_records": 3845,
+    "records_per_10k": 28.609
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 28,
+    "total_records": 11666,
+    "records_per_10k": 24.001
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 135,
+    "total_records": 30947,
+    "records_per_10k": 43.623
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 8,
+    "total_records": 30947,
+    "records_per_10k": 2.585
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 73,
+    "total_records": 29222,
+    "records_per_10k": 24.981
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 80,
+    "total_records": 40245,
+    "records_per_10k": 19.878
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 67,
+    "total_records": 38939,
+    "records_per_10k": 17.206
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 191,
+    "total_records": 75165,
+    "records_per_10k": 25.411
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 157,
+    "total_records": 72986,
+    "records_per_10k": 21.511
+  },
+  {
+    "bucket": "Labor, underfunding, and austerity",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 2,
+    "total_records": 868,
+    "records_per_10k": 23.041
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 8,
+    "total_records": 30947,
+    "records_per_10k": 2.585
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 53,
+    "total_records": 29222,
+    "records_per_10k": 18.137
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 138,
+    "total_records": 40245,
+    "records_per_10k": 34.29
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 172,
+    "total_records": 38939,
+    "records_per_10k": 44.172
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 510,
+    "total_records": 75165,
+    "records_per_10k": 67.851
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 401,
+    "total_records": 72986,
+    "records_per_10k": 54.942
+  },
+  {
+    "bucket": "Later culture and method controls",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 3,
+    "total_records": 868,
+    "records_per_10k": 34.562
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 203,
+    "records_per_10k": 147.783
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 10,
+    "total_records": 326,
+    "records_per_10k": 306.748
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 23,
+    "total_records": 262,
+    "records_per_10k": 877.863
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 22,
+    "total_records": 421,
+    "records_per_10k": 522.565
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 9,
+    "total_records": 291,
+    "records_per_10k": 309.278
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 416,
+    "records_per_10k": 168.269
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 45,
+    "total_records": 1516,
+    "records_per_10k": 296.834
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 79,
+    "total_records": 3845,
+    "records_per_10k": 205.462
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 152,
+    "total_records": 11666,
+    "records_per_10k": 130.293
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 273,
+    "total_records": 30947,
+    "records_per_10k": 88.215
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 30,
+    "total_records": 30947,
+    "records_per_10k": 9.694
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 297,
+    "total_records": 29222,
+    "records_per_10k": 101.636
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 562,
+    "total_records": 40245,
+    "records_per_10k": 139.645
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 568,
+    "total_records": 38939,
+    "records_per_10k": 145.869
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 1095,
+    "total_records": 75165,
+    "records_per_10k": 145.68
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 1136,
+    "total_records": 72986,
+    "records_per_10k": 155.646
+  },
+  {
+    "bucket": "Material conditions and housing",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 9,
+    "total_records": 868,
+    "records_per_10k": 103.687
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 203,
+    "records_per_10k": 49.261
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 326,
+    "records_per_10k": 30.675
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 4,
+    "total_records": 262,
+    "records_per_10k": 152.672
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 421,
+    "records_per_10k": 142.518
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 9,
+    "total_records": 291,
+    "records_per_10k": 309.278
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 416,
+    "records_per_10k": 72.115
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 18,
+    "total_records": 1516,
+    "records_per_10k": 118.734
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 45,
+    "total_records": 3845,
+    "records_per_10k": 117.035
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 153,
+    "total_records": 11666,
+    "records_per_10k": 131.15
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 283,
+    "total_records": 30947,
+    "records_per_10k": 91.447
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 33,
+    "total_records": 30947,
+    "records_per_10k": 10.663
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 354,
+    "total_records": 29222,
+    "records_per_10k": 121.142
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 504,
+    "total_records": 40245,
+    "records_per_10k": 125.233
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 553,
+    "total_records": 38939,
+    "records_per_10k": 142.017
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 1140,
+    "total_records": 75165,
+    "records_per_10k": 151.666
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 1184,
+    "total_records": 72986,
+    "records_per_10k": 162.223
+  },
+  {
+    "bucket": "Mental health and social strain",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 9,
+    "total_records": 868,
+    "records_per_10k": 103.687
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 326,
+    "records_per_10k": 30.675
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 421,
+    "records_per_10k": 23.753
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 4,
+    "total_records": 3845,
+    "records_per_10k": 10.403
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 5,
+    "total_records": 11666,
+    "records_per_10k": 4.286
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 771,
+    "total_records": 30947,
+    "records_per_10k": 249.136
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 30947,
+    "records_per_10k": 2.262
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 1431,
+    "total_records": 29222,
+    "records_per_10k": 489.7
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 1548,
+    "total_records": 40245,
+    "records_per_10k": 384.644
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 309,
+    "total_records": 38939,
+    "records_per_10k": 79.355
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 324,
+    "total_records": 75165,
+    "records_per_10k": 43.105
+  },
+  {
+    "bucket": "Public health and campus access",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 281,
+    "total_records": 72986,
+    "records_per_10k": 38.501
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 203,
+    "records_per_10k": 98.522
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 262,
+    "records_per_10k": 76.336
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 291,
+    "records_per_10k": 34.364
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 1516,
+    "records_per_10k": 19.789
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 20,
+    "total_records": 3845,
+    "records_per_10k": 52.016
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 95,
+    "total_records": 11666,
+    "records_per_10k": 81.433
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 352,
+    "total_records": 30947,
+    "records_per_10k": 113.743
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 30947,
+    "records_per_10k": 2.262
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 243,
+    "total_records": 29222,
+    "records_per_10k": 83.157
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 155,
+    "total_records": 40245,
+    "records_per_10k": 38.514
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 148,
+    "total_records": 38939,
+    "records_per_10k": 38.008
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 278,
+    "total_records": 75165,
+    "records_per_10k": 36.985
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 334,
+    "total_records": 72986,
+    "records_per_10k": 45.762
+  },
+  {
+    "bucket": "Remote exams and surveillance",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 4,
+    "total_records": 868,
+    "records_per_10k": 46.083
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 291,
+    "records_per_10k": 34.364
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 1516,
+    "records_per_10k": 46.174
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 22,
+    "total_records": 3845,
+    "records_per_10k": 57.217
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 70,
+    "total_records": 11666,
+    "records_per_10k": 60.003
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 844,
+    "total_records": 30947,
+    "records_per_10k": 272.724
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 20,
+    "total_records": 30947,
+    "records_per_10k": 6.463
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 1099,
+    "total_records": 29222,
+    "records_per_10k": 376.087
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 880,
+    "total_records": 40245,
+    "records_per_10k": 218.661
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 607,
+    "total_records": 38939,
+    "records_per_10k": 155.885
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 1084,
+    "total_records": 75165,
+    "records_per_10k": 144.216
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 1054,
+    "total_records": 72986,
+    "records_per_10k": 144.411
+  },
+  {
+    "bucket": "Remote instruction and course modality",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 19,
+    "total_records": 868,
+    "records_per_10k": 218.894
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 203,
+    "records_per_10k": 49.261
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 326,
+    "records_per_10k": 184.049
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 262,
+    "records_per_10k": 38.168
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 421,
+    "records_per_10k": 71.259
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 4,
+    "total_records": 416,
+    "records_per_10k": 96.154
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 1516,
+    "records_per_10k": 39.578
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 10,
+    "total_records": 3845,
+    "records_per_10k": 26.008
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 34,
+    "total_records": 11666,
+    "records_per_10k": 29.145
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 105,
+    "total_records": 30947,
+    "records_per_10k": 33.929
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 6,
+    "total_records": 30947,
+    "records_per_10k": 1.939
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 155,
+    "total_records": 29222,
+    "records_per_10k": 53.042
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 257,
+    "total_records": 40245,
+    "records_per_10k": 63.859
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 282,
+    "total_records": 38939,
+    "records_per_10k": 72.421
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 670,
+    "total_records": 75165,
+    "records_per_10k": 89.137
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 508,
+    "total_records": 72986,
+    "records_per_10k": 69.602
+  },
+  {
+    "bucket": "Safety, security, and public conflict",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 7,
+    "total_records": 868,
+    "records_per_10k": 80.645
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 203,
+    "records_per_10k": 49.261
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 326,
+    "records_per_10k": 30.675
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 262,
+    "records_per_10k": 38.168
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 1,
+    "total_records": 1516,
+    "records_per_10k": 6.596
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 10,
+    "total_records": 3845,
+    "records_per_10k": 26.008
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 49,
+    "total_records": 11666,
+    "records_per_10k": 42.002
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 165,
+    "total_records": 30947,
+    "records_per_10k": 53.317
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 17,
+    "total_records": 30947,
+    "records_per_10k": 5.493
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 221,
+    "total_records": 29222,
+    "records_per_10k": 75.628
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 237,
+    "total_records": 40245,
+    "records_per_10k": 58.889
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 201,
+    "total_records": 38939,
+    "records_per_10k": 51.619
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 296,
+    "total_records": 75165,
+    "records_per_10k": 39.38
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 318,
+    "total_records": 72986,
+    "records_per_10k": 43.57
+  },
+  {
+    "bucket": "Student group chats and peer networks",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 1,
+    "total_records": 868,
+    "records_per_10k": 11.521
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2011,
+    "period": "pre",
+    "unique_records": 2,
+    "total_records": 203,
+    "records_per_10k": 98.522
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2012,
+    "period": "pre",
+    "unique_records": 4,
+    "total_records": 326,
+    "records_per_10k": 122.699
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2013,
+    "period": "pre",
+    "unique_records": 5,
+    "total_records": 262,
+    "records_per_10k": 190.84
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2014,
+    "period": "pre",
+    "unique_records": 5,
+    "total_records": 421,
+    "records_per_10k": 118.765
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2015,
+    "period": "pre",
+    "unique_records": 5,
+    "total_records": 291,
+    "records_per_10k": 171.821
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2016,
+    "period": "pre",
+    "unique_records": 3,
+    "total_records": 416,
+    "records_per_10k": 72.115
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2017,
+    "period": "pre",
+    "unique_records": 7,
+    "total_records": 1516,
+    "records_per_10k": 46.174
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2018,
+    "period": "pre",
+    "unique_records": 23,
+    "total_records": 3845,
+    "records_per_10k": 59.818
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2019,
+    "period": "pre",
+    "unique_records": 94,
+    "total_records": 11666,
+    "records_per_10k": 80.576
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2020,
+    "period": "post",
+    "unique_records": 327,
+    "total_records": 30947,
+    "records_per_10k": 105.665
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2020,
+    "period": "pre",
+    "unique_records": 19,
+    "total_records": 30947,
+    "records_per_10k": 6.14
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2021,
+    "period": "post",
+    "unique_records": 288,
+    "total_records": 29222,
+    "records_per_10k": 98.556
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2022,
+    "period": "post",
+    "unique_records": 296,
+    "total_records": 40245,
+    "records_per_10k": 73.55
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2023,
+    "period": "post",
+    "unique_records": 240,
+    "total_records": 38939,
+    "records_per_10k": 61.635
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2024,
+    "period": "post",
+    "unique_records": 509,
+    "total_records": 75165,
+    "records_per_10k": 67.718
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2025,
+    "period": "post",
+    "unique_records": 494,
+    "total_records": 72986,
+    "records_per_10k": 67.684
+  },
+  {
+    "bucket": "Trust, moderation, scams, and peer repair",
+    "year": 2026,
+    "period": "post",
+    "unique_records": 6,
+    "total_records": 868,
+    "records_per_10k": 69.124
+  }
+]

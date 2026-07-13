@@ -1,0 +1,278 @@
+left_bucket,right_bucket,period,overlap_records,left_records,right_records,jaccard_overlap,share_of_left,share_of_right
+"AI, authorship, and educational technology","Accessibility, disability, and accommodations",post,2,790,557,0.0015,0.0025,0.0036
+"AI, authorship, and educational technology",Administrative and platform infrastructure,post,35,790,12457,0.0026,0.0443,0.0028
+"AI, authorship, and educational technology",Administrative and platform infrastructure,pre,1,17,793,0.0012,0.0588,0.0013
+"AI, authorship, and educational technology","Advising, registration, transfer, and gateway courses",post,42,790,21207,0.0019,0.0532,0.002
+"AI, authorship, and educational technology","Advising, registration, transfer, and gateway courses",pre,1,17,1499,0.0007,0.0588,0.0007
+"AI, authorship, and educational technology","Campus climate, religion, and public identity",post,3,790,458,0.0024,0.0038,0.0066
+"AI, authorship, and educational technology",Campus services and daily logistics,post,20,790,7923,0.0023,0.0253,0.0025
+"AI, authorship, and educational technology",Campus services and daily logistics,pre,2,17,649,0.003,0.1176,0.0031
+"AI, authorship, and educational technology","Food, transit, and commuting",post,17,790,3902,0.0036,0.0215,0.0044
+"AI, authorship, and educational technology","Grading, relief, and basic needs",post,4,790,3015,0.0011,0.0051,0.0013
+"AI, authorship, and educational technology","International, immigration, multilingual, race, gender, and belonging",post,9,790,1979,0.0033,0.0114,0.0045
+"AI, authorship, and educational technology","Labor, underfunding, and austerity",post,8,790,705,0.0054,0.0101,0.0113
+"AI, authorship, and educational technology","Labor, underfunding, and austerity",pre,1,17,61,0.013,0.0588,0.0164
+"AI, authorship, and educational technology",Later culture and method controls,post,7,790,1285,0.0034,0.0089,0.0054
+"AI, authorship, and educational technology",Material conditions and housing,post,24,790,3940,0.0051,0.0304,0.0061
+"AI, authorship, and educational technology",Mental health and social strain,post,22,790,4027,0.0046,0.0278,0.0055
+"AI, authorship, and educational technology",Public health and campus access,post,16,790,4664,0.0029,0.0203,0.0034
+"AI, authorship, and educational technology",Remote exams and surveillance,post,67,790,1514,0.03,0.0848,0.0443
+"AI, authorship, and educational technology",Remote instruction and course modality,post,29,790,5587,0.0046,0.0367,0.0052
+"AI, authorship, and educational technology","Safety, security, and public conflict",post,6,790,1984,0.0022,0.0076,0.003
+"AI, authorship, and educational technology",Student group chats and peer networks,post,10,790,1439,0.0045,0.0127,0.0069
+"AI, authorship, and educational technology","Trust, moderation, scams, and peer repair",post,12,790,2160,0.0041,0.0152,0.0056
+"Accessibility, disability, and accommodations",Administrative and platform infrastructure,post,29,557,12457,0.0022,0.0521,0.0023
+"Accessibility, disability, and accommodations",Administrative and platform infrastructure,pre,2,18,793,0.0025,0.1111,0.0025
+"Accessibility, disability, and accommodations","Advising, registration, transfer, and gateway courses",post,84,557,21207,0.0039,0.1508,0.004
+"Accessibility, disability, and accommodations","Advising, registration, transfer, and gateway courses",pre,6,18,1499,0.004,0.3333,0.004
+"Accessibility, disability, and accommodations","Campus climate, religion, and public identity",post,5,557,458,0.005,0.009,0.0109
+"Accessibility, disability, and accommodations",Campus services and daily logistics,post,29,557,7923,0.0034,0.0521,0.0037
+"Accessibility, disability, and accommodations",Campus services and daily logistics,pre,2,18,649,0.003,0.1111,0.0031
+"Accessibility, disability, and accommodations","Food, transit, and commuting",post,31,557,3902,0.007,0.0557,0.0079
+"Accessibility, disability, and accommodations","Food, transit, and commuting",pre,2,18,349,0.0055,0.1111,0.0057
+"Accessibility, disability, and accommodations","Grading, relief, and basic needs",post,9,557,3015,0.0025,0.0162,0.003
+"Accessibility, disability, and accommodations","International, immigration, multilingual, race, gender, and belonging",post,16,557,1979,0.0063,0.0287,0.0081
+"Accessibility, disability, and accommodations","Labor, underfunding, and austerity",post,4,557,705,0.0032,0.0072,0.0057
+"Accessibility, disability, and accommodations","Labor, underfunding, and austerity",pre,2,18,61,0.026,0.1111,0.0328
+"Accessibility, disability, and accommodations",Later culture and method controls,post,1,557,1285,0.0005,0.0018,0.0008
+"Accessibility, disability, and accommodations",Material conditions and housing,post,43,557,3940,0.0097,0.0772,0.0109
+"Accessibility, disability, and accommodations",Material conditions and housing,pre,2,18,380,0.0051,0.1111,0.0053
+"Accessibility, disability, and accommodations",Mental health and social strain,post,68,557,4027,0.0151,0.1221,0.0169
+"Accessibility, disability, and accommodations",Mental health and social strain,pre,2,18,273,0.0069,0.1111,0.0073
+"Accessibility, disability, and accommodations",Public health and campus access,post,41,557,4664,0.0079,0.0736,0.0088
+"Accessibility, disability, and accommodations",Remote exams and surveillance,post,25,557,1514,0.0122,0.0449,0.0165
+"Accessibility, disability, and accommodations",Remote instruction and course modality,post,53,557,5587,0.0087,0.0952,0.0095
+"Accessibility, disability, and accommodations","Safety, security, and public conflict",post,9,557,1984,0.0036,0.0162,0.0045
+"Accessibility, disability, and accommodations",Student group chats and peer networks,post,5,557,1439,0.0025,0.009,0.0035
+"Accessibility, disability, and accommodations","Trust, moderation, scams, and peer repair",post,10,557,2160,0.0037,0.018,0.0046
+"Accessibility, disability, and accommodations","Trust, moderation, scams, and peer repair",pre,1,18,167,0.0054,0.0556,0.006
+Administrative and platform infrastructure,"Advising, registration, transfer, and gateway courses",post,2746,12457,21207,0.0888,0.2204,0.1295
+Administrative and platform infrastructure,"Advising, registration, transfer, and gateway courses",pre,158,793,1499,0.074,0.1992,0.1054
+Administrative and platform infrastructure,"Campus climate, religion, and public identity",post,17,12457,458,0.0013,0.0014,0.0371
+Administrative and platform infrastructure,"Campus climate, religion, and public identity",pre,2,793,36,0.0024,0.0025,0.0556
+Administrative and platform infrastructure,Campus services and daily logistics,post,812,12457,7923,0.0415,0.0652,0.1025
+Administrative and platform infrastructure,Campus services and daily logistics,pre,36,793,649,0.0256,0.0454,0.0555
+Administrative and platform infrastructure,"Food, transit, and commuting",post,68,12457,3902,0.0042,0.0055,0.0174
+Administrative and platform infrastructure,"Food, transit, and commuting",pre,4,793,349,0.0035,0.005,0.0115
+Administrative and platform infrastructure,"Grading, relief, and basic needs",post,396,12457,3015,0.0263,0.0318,0.1313
+Administrative and platform infrastructure,"Grading, relief, and basic needs",pre,14,793,75,0.0164,0.0177,0.1867
+Administrative and platform infrastructure,"International, immigration, multilingual, race, gender, and belonging",post,61,12457,1979,0.0042,0.0049,0.0308
+Administrative and platform infrastructure,"International, immigration, multilingual, race, gender, and belonging",pre,1,793,88,0.0011,0.0013,0.0114
+Administrative and platform infrastructure,"Labor, underfunding, and austerity",post,33,12457,705,0.0025,0.0026,0.0468
+Administrative and platform infrastructure,"Labor, underfunding, and austerity",pre,2,793,61,0.0023,0.0025,0.0328
+Administrative and platform infrastructure,Later culture and method controls,post,38,12457,1285,0.0028,0.0031,0.0296
+Administrative and platform infrastructure,Material conditions and housing,post,147,12457,3940,0.009,0.0118,0.0373
+Administrative and platform infrastructure,Material conditions and housing,pre,7,793,380,0.006,0.0088,0.0184
+Administrative and platform infrastructure,Mental health and social strain,post,166,12457,4027,0.0102,0.0133,0.0412
+Administrative and platform infrastructure,Mental health and social strain,pre,9,793,273,0.0085,0.0113,0.033
+Administrative and platform infrastructure,Public health and campus access,post,245,12457,4664,0.0145,0.0197,0.0525
+Administrative and platform infrastructure,Public health and campus access,pre,1,793,18,0.0012,0.0013,0.0556
+Administrative and platform infrastructure,Remote exams and surveillance,post,79,12457,1514,0.0057,0.0063,0.0522
+Administrative and platform infrastructure,Remote exams and surveillance,pre,4,793,130,0.0044,0.005,0.0308
+Administrative and platform infrastructure,Remote instruction and course modality,post,537,12457,5587,0.0307,0.0431,0.0961
+Administrative and platform infrastructure,Remote instruction and course modality,pre,11,793,120,0.0122,0.0139,0.0917
+Administrative and platform infrastructure,"Safety, security, and public conflict",post,44,12457,1984,0.0031,0.0035,0.0222
+Administrative and platform infrastructure,"Safety, security, and public conflict",pre,2,793,71,0.0023,0.0025,0.0282
+Administrative and platform infrastructure,Student group chats and peer networks,post,78,12457,1439,0.0056,0.0063,0.0542
+Administrative and platform infrastructure,Student group chats and peer networks,pre,1,793,80,0.0011,0.0013,0.0125
+Administrative and platform infrastructure,"Trust, moderation, scams, and peer repair",post,358,12457,2160,0.0251,0.0287,0.1657
+Administrative and platform infrastructure,"Trust, moderation, scams, and peer repair",pre,15,793,167,0.0159,0.0189,0.0898
+"Advising, registration, transfer, and gateway courses","Campus climate, religion, and public identity",post,25,21207,458,0.0012,0.0012,0.0546
+"Advising, registration, transfer, and gateway courses","Campus climate, religion, and public identity",pre,7,1499,36,0.0046,0.0047,0.1944
+"Advising, registration, transfer, and gateway courses",Campus services and daily logistics,post,1261,21207,7923,0.0452,0.0595,0.1592
+"Advising, registration, transfer, and gateway courses",Campus services and daily logistics,pre,101,1499,649,0.0493,0.0674,0.1556
+"Advising, registration, transfer, and gateway courses","Food, transit, and commuting",post,214,21207,3902,0.0086,0.0101,0.0548
+"Advising, registration, transfer, and gateway courses","Food, transit, and commuting",pre,21,1499,349,0.0115,0.014,0.0602
+"Advising, registration, transfer, and gateway courses","Grading, relief, and basic needs",post,164,21207,3015,0.0068,0.0077,0.0544
+"Advising, registration, transfer, and gateway courses","Grading, relief, and basic needs",pre,5,1499,75,0.0032,0.0033,0.0667
+"Advising, registration, transfer, and gateway courses","International, immigration, multilingual, race, gender, and belonging",post,192,21207,1979,0.0084,0.0091,0.097
+"Advising, registration, transfer, and gateway courses","International, immigration, multilingual, race, gender, and belonging",pre,7,1499,88,0.0044,0.0047,0.0795
+"Advising, registration, transfer, and gateway courses","Labor, underfunding, and austerity",post,77,21207,705,0.0035,0.0036,0.1092
+"Advising, registration, transfer, and gateway courses","Labor, underfunding, and austerity",pre,11,1499,61,0.0071,0.0073,0.1803
+"Advising, registration, transfer, and gateway courses",Later culture and method controls,post,183,21207,1285,0.0082,0.0086,0.1424
+"Advising, registration, transfer, and gateway courses",Material conditions and housing,post,199,21207,3940,0.008,0.0094,0.0505
+"Advising, registration, transfer, and gateway courses",Material conditions and housing,pre,11,1499,380,0.0059,0.0073,0.0289
+"Advising, registration, transfer, and gateway courses",Mental health and social strain,post,438,21207,4027,0.0177,0.0207,0.1088
+"Advising, registration, transfer, and gateway courses",Mental health and social strain,pre,32,1499,273,0.0184,0.0213,0.1172
+"Advising, registration, transfer, and gateway courses",Public health and campus access,post,330,21207,4664,0.0129,0.0156,0.0708
+"Advising, registration, transfer, and gateway courses",Public health and campus access,pre,2,1499,18,0.0013,0.0013,0.1111
+"Advising, registration, transfer, and gateway courses",Remote exams and surveillance,post,71,21207,1514,0.0031,0.0033,0.0469
+"Advising, registration, transfer, and gateway courses",Remote exams and surveillance,pre,9,1499,130,0.0056,0.006,0.0692
+"Advising, registration, transfer, and gateway courses",Remote instruction and course modality,post,608,21207,5587,0.0232,0.0287,0.1088
+"Advising, registration, transfer, and gateway courses",Remote instruction and course modality,pre,12,1499,120,0.0075,0.008,0.1
+"Advising, registration, transfer, and gateway courses","Safety, security, and public conflict",post,49,21207,1984,0.0021,0.0023,0.0247
+"Advising, registration, transfer, and gateway courses","Safety, security, and public conflict",pre,8,1499,71,0.0051,0.0053,0.1127
+"Advising, registration, transfer, and gateway courses",Student group chats and peer networks,post,66,21207,1439,0.0029,0.0031,0.0459
+"Advising, registration, transfer, and gateway courses",Student group chats and peer networks,pre,2,1499,80,0.0013,0.0013,0.025
+"Advising, registration, transfer, and gateway courses","Trust, moderation, scams, and peer repair",post,316,21207,2160,0.0137,0.0149,0.1463
+"Advising, registration, transfer, and gateway courses","Trust, moderation, scams, and peer repair",pre,19,1499,167,0.0115,0.0127,0.1138
+"Campus climate, religion, and public identity",Campus services and daily logistics,post,12,458,7923,0.0014,0.0262,0.0015
+"Campus climate, religion, and public identity",Campus services and daily logistics,pre,2,36,649,0.0029,0.0556,0.0031
+"Campus climate, religion, and public identity","Food, transit, and commuting",post,33,458,3902,0.0076,0.0721,0.0085
+"Campus climate, religion, and public identity","Food, transit, and commuting",pre,5,36,349,0.0132,0.1389,0.0143
+"Campus climate, religion, and public identity","Grading, relief, and basic needs",post,6,458,3015,0.0017,0.0131,0.002
+"Campus climate, religion, and public identity","Grading, relief, and basic needs",pre,1,36,75,0.0091,0.0278,0.0133
+"Campus climate, religion, and public identity","International, immigration, multilingual, race, gender, and belonging",post,41,458,1979,0.0171,0.0895,0.0207
+"Campus climate, religion, and public identity","International, immigration, multilingual, race, gender, and belonging",pre,1,36,88,0.0081,0.0278,0.0114
+"Campus climate, religion, and public identity","Labor, underfunding, and austerity",post,5,458,705,0.0043,0.0109,0.0071
+"Campus climate, religion, and public identity",Later culture and method controls,post,1,458,1285,0.0006,0.0022,0.0008
+"Campus climate, religion, and public identity",Material conditions and housing,post,23,458,3940,0.0053,0.0502,0.0058
+"Campus climate, religion, and public identity",Material conditions and housing,pre,4,36,380,0.0097,0.1111,0.0105
+"Campus climate, religion, and public identity",Mental health and social strain,post,14,458,4027,0.0031,0.0306,0.0035
+"Campus climate, religion, and public identity",Mental health and social strain,pre,4,36,273,0.0131,0.1111,0.0147
+"Campus climate, religion, and public identity",Public health and campus access,post,11,458,4664,0.0022,0.024,0.0024
+"Campus climate, religion, and public identity",Public health and campus access,pre,1,36,18,0.0189,0.0278,0.0556
+"Campus climate, religion, and public identity",Remote exams and surveillance,post,3,458,1514,0.0015,0.0066,0.002
+"Campus climate, religion, and public identity",Remote instruction and course modality,post,10,458,5587,0.0017,0.0218,0.0018
+"Campus climate, religion, and public identity","Safety, security, and public conflict",post,51,458,1984,0.0213,0.1114,0.0257
+"Campus climate, religion, and public identity","Safety, security, and public conflict",pre,2,36,71,0.019,0.0556,0.0282
+"Campus climate, religion, and public identity",Student group chats and peer networks,post,1,458,1439,0.0005,0.0022,0.0007
+"Campus climate, religion, and public identity","Trust, moderation, scams, and peer repair",post,4,458,2160,0.0015,0.0087,0.0019
+"Campus climate, religion, and public identity","Trust, moderation, scams, and peer repair",pre,1,36,167,0.005,0.0278,0.006
+Campus services and daily logistics,"Food, transit, and commuting",post,218,7923,3902,0.0188,0.0275,0.0559
+Campus services and daily logistics,"Food, transit, and commuting",pre,17,649,349,0.0173,0.0262,0.0487
+Campus services and daily logistics,"Grading, relief, and basic needs",post,215,7923,3015,0.0201,0.0271,0.0713
+Campus services and daily logistics,"Grading, relief, and basic needs",pre,7,649,75,0.0098,0.0108,0.0933
+Campus services and daily logistics,"International, immigration, multilingual, race, gender, and belonging",post,50,7923,1979,0.0051,0.0063,0.0253
+Campus services and daily logistics,"International, immigration, multilingual, race, gender, and belonging",pre,4,649,88,0.0055,0.0062,0.0455
+Campus services and daily logistics,"Labor, underfunding, and austerity",post,35,7923,705,0.0041,0.0044,0.0496
+Campus services and daily logistics,"Labor, underfunding, and austerity",pre,4,649,61,0.0057,0.0062,0.0656
+Campus services and daily logistics,Later culture and method controls,post,14,7923,1285,0.0015,0.0018,0.0109
+Campus services and daily logistics,Material conditions and housing,post,318,7923,3940,0.0275,0.0401,0.0807
+Campus services and daily logistics,Material conditions and housing,pre,38,649,380,0.0383,0.0586,0.1
+Campus services and daily logistics,Mental health and social strain,post,158,7923,4027,0.0134,0.0199,0.0392
+Campus services and daily logistics,Mental health and social strain,pre,7,649,273,0.0077,0.0108,0.0256
+Campus services and daily logistics,Public health and campus access,post,180,7923,4664,0.0145,0.0227,0.0386
+Campus services and daily logistics,Public health and campus access,pre,2,649,18,0.003,0.0031,0.1111
+Campus services and daily logistics,Remote exams and surveillance,post,22,7923,1514,0.0023,0.0028,0.0145
+Campus services and daily logistics,Remote exams and surveillance,pre,5,649,130,0.0065,0.0077,0.0385
+Campus services and daily logistics,Remote instruction and course modality,post,217,7923,5587,0.0163,0.0274,0.0388
+Campus services and daily logistics,Remote instruction and course modality,pre,6,649,120,0.0079,0.0092,0.05
+Campus services and daily logistics,"Safety, security, and public conflict",post,82,7923,1984,0.0083,0.0103,0.0413
+Campus services and daily logistics,"Safety, security, and public conflict",pre,5,649,71,0.007,0.0077,0.0704
+Campus services and daily logistics,Student group chats and peer networks,post,30,7923,1439,0.0032,0.0038,0.0208
+Campus services and daily logistics,"Trust, moderation, scams, and peer repair",post,207,7923,2160,0.021,0.0261,0.0958
+Campus services and daily logistics,"Trust, moderation, scams, and peer repair",pre,10,649,167,0.0124,0.0154,0.0599
+"Food, transit, and commuting","Grading, relief, and basic needs",post,35,3902,3015,0.0051,0.009,0.0116
+"Food, transit, and commuting","Grading, relief, and basic needs",pre,2,349,75,0.0047,0.0057,0.0267
+"Food, transit, and commuting","International, immigration, multilingual, race, gender, and belonging",post,68,3902,1979,0.0117,0.0174,0.0344
+"Food, transit, and commuting","International, immigration, multilingual, race, gender, and belonging",pre,2,349,88,0.0046,0.0057,0.0227
+"Food, transit, and commuting","Labor, underfunding, and austerity",post,36,3902,705,0.0079,0.0092,0.0511
+"Food, transit, and commuting","Labor, underfunding, and austerity",pre,7,349,61,0.0174,0.0201,0.1148
+"Food, transit, and commuting",Later culture and method controls,post,17,3902,1285,0.0033,0.0044,0.0132
+"Food, transit, and commuting",Material conditions and housing,post,455,3902,3940,0.0616,0.1166,0.1155
+"Food, transit, and commuting",Material conditions and housing,pre,39,349,380,0.0565,0.1117,0.1026
+"Food, transit, and commuting",Mental health and social strain,post,306,3902,4027,0.0401,0.0784,0.076
+"Food, transit, and commuting",Mental health and social strain,pre,27,349,273,0.0454,0.0774,0.0989
+"Food, transit, and commuting",Public health and campus access,post,131,3902,4664,0.0155,0.0336,0.0281
+"Food, transit, and commuting",Public health and campus access,pre,1,349,18,0.0027,0.0029,0.0556
+"Food, transit, and commuting",Remote exams and surveillance,post,20,3902,1514,0.0037,0.0051,0.0132
+"Food, transit, and commuting",Remote exams and surveillance,pre,2,349,130,0.0042,0.0057,0.0154
+"Food, transit, and commuting",Remote instruction and course modality,post,175,3902,5587,0.0188,0.0448,0.0313
+"Food, transit, and commuting",Remote instruction and course modality,pre,1,349,120,0.0021,0.0029,0.0083
+"Food, transit, and commuting","Safety, security, and public conflict",post,65,3902,1984,0.0112,0.0167,0.0328
+"Food, transit, and commuting","Safety, security, and public conflict",pre,6,349,71,0.0145,0.0172,0.0845
+"Food, transit, and commuting",Student group chats and peer networks,post,36,3902,1439,0.0068,0.0092,0.025
+"Food, transit, and commuting",Student group chats and peer networks,pre,4,349,80,0.0094,0.0115,0.05
+"Food, transit, and commuting","Trust, moderation, scams, and peer repair",post,28,3902,2160,0.0046,0.0072,0.013
+"Food, transit, and commuting","Trust, moderation, scams, and peer repair",pre,4,349,167,0.0078,0.0115,0.024
+"Grading, relief, and basic needs","International, immigration, multilingual, race, gender, and belonging",post,31,3015,1979,0.0062,0.0103,0.0157
+"Grading, relief, and basic needs","Labor, underfunding, and austerity",post,5,3015,705,0.0013,0.0017,0.0071
+"Grading, relief, and basic needs",Later culture and method controls,post,2,3015,1285,0.0005,0.0007,0.0016
+"Grading, relief, and basic needs",Material conditions and housing,post,57,3015,3940,0.0083,0.0189,0.0145
+"Grading, relief, and basic needs",Material conditions and housing,pre,1,75,380,0.0022,0.0133,0.0026
+"Grading, relief, and basic needs",Mental health and social strain,post,56,3015,4027,0.008,0.0186,0.0139
+"Grading, relief, and basic needs",Mental health and social strain,pre,1,75,273,0.0029,0.0133,0.0037
+"Grading, relief, and basic needs",Public health and campus access,post,72,3015,4664,0.0095,0.0239,0.0154
+"Grading, relief, and basic needs",Remote exams and surveillance,post,4,3015,1514,0.0009,0.0013,0.0026
+"Grading, relief, and basic needs",Remote instruction and course modality,post,27,3015,5587,0.0031,0.009,0.0048
+"Grading, relief, and basic needs","Safety, security, and public conflict",post,20,3015,1984,0.004,0.0066,0.0101
+"Grading, relief, and basic needs","Safety, security, and public conflict",pre,2,75,71,0.0139,0.0267,0.0282
+"Grading, relief, and basic needs",Student group chats and peer networks,post,2,3015,1439,0.0004,0.0007,0.0014
+"Grading, relief, and basic needs","Trust, moderation, scams, and peer repair",post,77,3015,2160,0.0151,0.0255,0.0356
+"International, immigration, multilingual, race, gender, and belonging","Labor, underfunding, and austerity",post,17,1979,705,0.0064,0.0086,0.0241
+"International, immigration, multilingual, race, gender, and belonging","Labor, underfunding, and austerity",pre,1,88,61,0.0068,0.0114,0.0164
+"International, immigration, multilingual, race, gender, and belonging",Later culture and method controls,post,8,1979,1285,0.0025,0.004,0.0062
+"International, immigration, multilingual, race, gender, and belonging",Material conditions and housing,post,99,1979,3940,0.017,0.05,0.0251
+"International, immigration, multilingual, race, gender, and belonging",Material conditions and housing,pre,7,88,380,0.0152,0.0795,0.0184
+"International, immigration, multilingual, race, gender, and belonging",Mental health and social strain,post,75,1979,4027,0.0126,0.0379,0.0186
+"International, immigration, multilingual, race, gender, and belonging",Mental health and social strain,pre,8,88,273,0.0227,0.0909,0.0293
+"International, immigration, multilingual, race, gender, and belonging",Public health and campus access,post,60,1979,4664,0.0091,0.0303,0.0129
+"International, immigration, multilingual, race, gender, and belonging",Public health and campus access,pre,2,88,18,0.0192,0.0227,0.1111
+"International, immigration, multilingual, race, gender, and belonging",Remote exams and surveillance,post,18,1979,1514,0.0052,0.0091,0.0119
+"International, immigration, multilingual, race, gender, and belonging",Remote instruction and course modality,post,63,1979,5587,0.0084,0.0318,0.0113
+"International, immigration, multilingual, race, gender, and belonging",Remote instruction and course modality,pre,1,88,120,0.0048,0.0114,0.0083
+"International, immigration, multilingual, race, gender, and belonging","Safety, security, and public conflict",post,51,1979,1984,0.013,0.0258,0.0257
+"International, immigration, multilingual, race, gender, and belonging","Safety, security, and public conflict",pre,4,88,71,0.0258,0.0455,0.0563
+"International, immigration, multilingual, race, gender, and belonging",Student group chats and peer networks,post,13,1979,1439,0.0038,0.0066,0.009
+"International, immigration, multilingual, race, gender, and belonging","Trust, moderation, scams, and peer repair",post,26,1979,2160,0.0063,0.0131,0.012
+"International, immigration, multilingual, race, gender, and belonging","Trust, moderation, scams, and peer repair",pre,2,88,167,0.0079,0.0227,0.012
+"Labor, underfunding, and austerity",Later culture and method controls,post,2,705,1285,0.001,0.0028,0.0016
+"Labor, underfunding, and austerity",Material conditions and housing,post,33,705,3940,0.0072,0.0468,0.0084
+"Labor, underfunding, and austerity",Material conditions and housing,pre,8,61,380,0.0185,0.1311,0.0211
+"Labor, underfunding, and austerity",Mental health and social strain,post,27,705,4027,0.0057,0.0383,0.0067
+"Labor, underfunding, and austerity",Mental health and social strain,pre,3,61,273,0.0091,0.0492,0.011
+"Labor, underfunding, and austerity",Public health and campus access,post,52,705,4664,0.0098,0.0738,0.0111
+"Labor, underfunding, and austerity",Remote exams and surveillance,post,15,705,1514,0.0068,0.0213,0.0099
+"Labor, underfunding, and austerity",Remote exams and surveillance,pre,3,61,130,0.016,0.0492,0.0231
+"Labor, underfunding, and austerity",Remote instruction and course modality,post,34,705,5587,0.0054,0.0482,0.0061
+"Labor, underfunding, and austerity",Remote instruction and course modality,pre,1,61,120,0.0056,0.0164,0.0083
+"Labor, underfunding, and austerity","Safety, security, and public conflict",post,20,705,1984,0.0075,0.0284,0.0101
+"Labor, underfunding, and austerity","Safety, security, and public conflict",pre,3,61,71,0.0233,0.0492,0.0423
+"Labor, underfunding, and austerity",Student group chats and peer networks,post,6,705,1439,0.0028,0.0085,0.0042
+"Labor, underfunding, and austerity",Student group chats and peer networks,pre,2,61,80,0.0144,0.0328,0.025
+"Labor, underfunding, and austerity","Trust, moderation, scams, and peer repair",post,12,705,2160,0.0042,0.017,0.0056
+"Labor, underfunding, and austerity","Trust, moderation, scams, and peer repair",pre,4,61,167,0.0179,0.0656,0.024
+Later culture and method controls,Material conditions and housing,post,8,1285,3940,0.0015,0.0062,0.002
+Later culture and method controls,Mental health and social strain,post,35,1285,4027,0.0066,0.0272,0.0087
+Later culture and method controls,Public health and campus access,post,8,1285,4664,0.0013,0.0062,0.0017
+Later culture and method controls,Remote exams and surveillance,post,4,1285,1514,0.0014,0.0031,0.0026
+Later culture and method controls,Remote instruction and course modality,post,26,1285,5587,0.0038,0.0202,0.0047
+Later culture and method controls,"Safety, security, and public conflict",post,5,1285,1984,0.0015,0.0039,0.0025
+Later culture and method controls,Student group chats and peer networks,post,6,1285,1439,0.0022,0.0047,0.0042
+Later culture and method controls,"Trust, moderation, scams, and peer repair",post,9,1285,2160,0.0026,0.007,0.0042
+Material conditions and housing,Mental health and social strain,post,195,3940,4027,0.0251,0.0495,0.0484
+Material conditions and housing,Mental health and social strain,pre,16,380,273,0.0251,0.0421,0.0586
+Material conditions and housing,Public health and campus access,post,118,3940,4664,0.0139,0.0299,0.0253
+Material conditions and housing,Public health and campus access,pre,2,380,18,0.0051,0.0053,0.1111
+Material conditions and housing,Remote exams and surveillance,post,26,3940,1514,0.0048,0.0066,0.0172
+Material conditions and housing,Remote exams and surveillance,pre,5,380,130,0.0099,0.0132,0.0385
+Material conditions and housing,Remote instruction and course modality,post,98,3940,5587,0.0104,0.0249,0.0175
+Material conditions and housing,Remote instruction and course modality,pre,3,380,120,0.006,0.0079,0.025
+Material conditions and housing,"Safety, security, and public conflict",post,52,3940,1984,0.0089,0.0132,0.0262
+Material conditions and housing,"Safety, security, and public conflict",pre,7,380,71,0.0158,0.0184,0.0986
+Material conditions and housing,Student group chats and peer networks,post,41,3940,1439,0.0077,0.0104,0.0285
+Material conditions and housing,"Trust, moderation, scams, and peer repair",post,41,3940,2160,0.0068,0.0104,0.019
+Material conditions and housing,"Trust, moderation, scams, and peer repair",pre,5,380,167,0.0092,0.0132,0.0299
+Mental health and social strain,Public health and campus access,post,158,4027,4664,0.0185,0.0392,0.0339
+Mental health and social strain,Remote exams and surveillance,post,45,4027,1514,0.0082,0.0112,0.0297
+Mental health and social strain,Remote exams and surveillance,pre,4,273,130,0.01,0.0147,0.0308
+Mental health and social strain,Remote instruction and course modality,post,138,4027,5587,0.0146,0.0343,0.0247
+Mental health and social strain,Remote instruction and course modality,pre,4,273,120,0.0103,0.0147,0.0333
+Mental health and social strain,"Safety, security, and public conflict",post,36,4027,1984,0.006,0.0089,0.0181
+Mental health and social strain,"Safety, security, and public conflict",pre,1,273,71,0.0029,0.0037,0.0141
+Mental health and social strain,Student group chats and peer networks,post,85,4027,1439,0.0158,0.0211,0.0591
+Mental health and social strain,Student group chats and peer networks,pre,3,273,80,0.0086,0.011,0.0375
+Mental health and social strain,"Trust, moderation, scams, and peer repair",post,57,4027,2160,0.0093,0.0142,0.0264
+Mental health and social strain,"Trust, moderation, scams, and peer repair",pre,3,273,167,0.0069,0.011,0.018
+Public health and campus access,Remote exams and surveillance,post,149,4664,1514,0.0247,0.0319,0.0984
+Public health and campus access,Remote instruction and course modality,post,537,4664,5587,0.0553,0.1151,0.0961
+Public health and campus access,"Safety, security, and public conflict",post,97,4664,1984,0.0148,0.0208,0.0489
+Public health and campus access,"Safety, security, and public conflict",pre,1,18,71,0.0114,0.0556,0.0141
+Public health and campus access,Student group chats and peer networks,post,44,4664,1439,0.0073,0.0094,0.0306
+Public health and campus access,"Trust, moderation, scams, and peer repair",post,155,4664,2160,0.0232,0.0332,0.0718
+Remote exams and surveillance,Remote instruction and course modality,post,143,1514,5587,0.0206,0.0945,0.0256
+Remote exams and surveillance,"Safety, security, and public conflict",post,10,1514,1984,0.0029,0.0066,0.005
+Remote exams and surveillance,"Safety, security, and public conflict",pre,1,130,71,0.005,0.0077,0.0141
+Remote exams and surveillance,Student group chats and peer networks,post,44,1514,1439,0.0151,0.0291,0.0306
+Remote exams and surveillance,Student group chats and peer networks,pre,1,130,80,0.0048,0.0077,0.0125
+Remote exams and surveillance,"Trust, moderation, scams, and peer repair",post,20,1514,2160,0.0055,0.0132,0.0093
+Remote exams and surveillance,"Trust, moderation, scams, and peer repair",pre,4,130,167,0.0137,0.0308,0.024
+Remote instruction and course modality,"Safety, security, and public conflict",post,45,5587,1984,0.006,0.0081,0.0227
+Remote instruction and course modality,Student group chats and peer networks,post,56,5587,1439,0.008,0.01,0.0389
+Remote instruction and course modality,"Trust, moderation, scams, and peer repair",post,64,5587,2160,0.0083,0.0115,0.0296
+"Safety, security, and public conflict",Student group chats and peer networks,post,13,1984,1439,0.0038,0.0066,0.009
+"Safety, security, and public conflict","Trust, moderation, scams, and peer repair",post,44,1984,2160,0.0107,0.0222,0.0204
+"Safety, security, and public conflict","Trust, moderation, scams, and peer repair",pre,4,71,167,0.0171,0.0563,0.024
+Student group chats and peer networks,"Trust, moderation, scams, and peer repair",post,29,1439,2160,0.0081,0.0202,0.0134
+Student group chats and peer networks,"Trust, moderation, scams, and peer repair",pre,1,80,167,0.0041,0.0125,0.006

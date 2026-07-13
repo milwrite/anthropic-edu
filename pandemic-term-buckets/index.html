@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CUNY Reddit Pandemic Term Buckets</title>
+  <meta name="description" content="Aggregate CUNY Reddit pandemic term-bucket charts and downloadable metadata-only CSVs.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/term-buckets.css">
+</head>
+<body class="term-buckets">
+  <main class="tb-shell">
+    <nav class="tb-topbar" aria-label="Site">
+      <a href="../">CUNY Reddit Stories</a>
+      <span>aggregate dashboard</span>
+      <a href="../all/">Single-page manuscript</a>
+    </nav>
+
+    <section class="tb-hero" aria-labelledby="page-title">
+      <div class="tb-title">
+        <h1 id="page-title">CUNY Reddit pandemic term buckets</h1>
+        <p>Rates, overlaps, bursts, subreddit cuts, record-type cuts, and control terms from the expanded pandemic term-bucket run.</p>
+      </div>
+      <div class="tb-note">
+        <p>Public data here stays at the aggregate and metadata level. Reddit post and comment bodies are not exported, and contextual findings should be paraphrased rather than quoted.</p>
+        <p id="load-status" class="tb-status">Loading aggregate datasets.</p>
+      </div>
+    </section>
+
+    <section class="tb-kpis" aria-label="Run summary">
+      <div class="tb-kpi">
+        <strong id="kpi-records">...</strong>
+        <span>records in coverage window</span>
+      </div>
+      <div class="tb-kpi">
+        <strong id="kpi-terms">...</strong>
+        <span>dictionary terms</span>
+      </div>
+      <div class="tb-kpi">
+        <strong id="kpi-buckets">...</strong>
+        <span>term buckets</span>
+      </div>
+      <div class="tb-kpi">
+        <strong id="kpi-matched">...</strong>
+        <span>matched records</span>
+      </div>
+    </section>
+
+    <section class="tb-runline" aria-label="Run metadata">
+      <span>Run</span>
+      <strong id="run-id">...</strong>
+      <span>Cutoff</span>
+      <strong>March 1, 2020</strong>
+      <span>Rate unit</span>
+      <strong>per 10k records</strong>
+    </section>
+
+    <section class="tb-controls" aria-label="Dashboard controls">
+      <div class="tb-tabs" role="tablist" aria-label="Views">
+        <button class="tb-tab" type="button" data-view="overview" aria-selected="true">Overview</button>
+        <button class="tb-tab" type="button" data-view="time" aria-selected="false">Time</button>
+        <button class="tb-tab" type="button" data-view="subreddits" aria-selected="false">Subreddits</button>
+        <button class="tb-tab" type="button" data-view="terms" aria-selected="false">Terms</button>
+        <button class="tb-tab" type="button" data-view="context" aria-selected="false">Context</button>
+        <button class="tb-tab" type="button" data-view="controls" aria-selected="false">Controls</button>
+        <button class="tb-tab" type="button" data-view="downloads" aria-selected="false">Downloads</button>
+      </div>
+      <div class="tb-control-right">
+        <label class="tb-label" for="bucket-select">Bucket</label>
+        <select id="bucket-select" class="tb-select"></select>
+        <label class="tb-label" for="term-search">Term</label>
+        <input id="term-search" class="tb-input" type="search" placeholder="filter terms">
+      </div>
+    </section>
+
+    <section id="view-overview" class="tb-view">
+      <div class="tb-grid">
+        <article class="tb-panel wide">
+          <h2>Pre/post bucket rates</h2>
+          <p>Post-cutoff rates are normalized against changing platform activity, which keeps the comparison separate from raw Reddit growth.</p>
+          <div id="chart-bucket-rates" class="tb-chart tall"></div>
+        </article>
+        <article class="tb-panel">
+          <h3>Burst peaks</h3>
+          <p>Peak quarters show where later interpretation needs period-specific evidence.</p>
+          <div id="chart-bursts" class="tb-chart"></div>
+        </article>
+        <article class="tb-panel">
+          <h3>Evidence boundary</h3>
+          <p>These charts describe term movement. Claims about intensified conditions need corroborating context, institutional timelines, and care with sparse buckets or subreddits.</p>
+          <ul class="tb-plain-list">
+            <li>Submissions use title plus selftext.</li>
+            <li>Comments use comment body only.</li>
+            <li>Downloads omit row-level match metadata.</li>
+            <li>Control terms help separate general platform growth from pandemic-linked vocabulary.</li>
+          </ul>
+        </article>
+        <section class="tb-table-wrap">
+          <div class="tb-table-head">
+            <h3>Bucket summary</h3>
+            <p>Counts and normalized pre/post rates for every bucket.</p>
+          </div>
+          <div id="table-buckets"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-time" class="tb-view" hidden>
+      <div class="tb-grid">
+        <article class="tb-panel">
+          <h2>Quarterly rate</h2>
+          <p>Quarterly rates show sustained changes more clearly than raw counts.</p>
+          <div id="chart-quarterly" class="tb-chart"></div>
+        </article>
+        <article class="tb-panel">
+          <h2>Monthly rate</h2>
+          <p>Monthly views expose sharp bursts and thin periods that yearly summaries can hide.</p>
+          <div id="chart-monthly" class="tb-chart"></div>
+        </article>
+        <section class="tb-table-wrap">
+          <div class="tb-table-head">
+            <h3>Burst diagnostics</h3>
+            <p>Peak-to-baseline ratios should be read with the bucket size and subreddit concentration.</p>
+          </div>
+          <div id="table-bursts"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-subreddits" class="tb-view" hidden>
+      <div class="tb-grid">
+        <article class="tb-panel">
+          <h2>Subreddit rates</h2>
+          <p>Within-subreddit cuts show whether a bucket is broad or driven by a single campus forum.</p>
+          <div id="chart-subreddits" class="tb-chart"></div>
+        </article>
+        <article class="tb-panel">
+          <h2>Record type</h2>
+          <p>Submission and comment rates keep topic starts separate from replies.</p>
+          <div id="chart-record-types" class="tb-chart"></div>
+        </article>
+        <section class="tb-table-wrap">
+          <div class="tb-table-head">
+            <h3>Subreddit concentration by year</h3>
+            <p>High concentration weakens broad claims unless the interpretation stays campus-specific.</p>
+          </div>
+          <div id="table-concentration"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-terms" class="tb-view" hidden>
+      <div class="tb-grid">
+        <article class="tb-panel wide">
+          <h2>Term rates within the selected bucket</h2>
+          <p>Strict zero-before and high-lift terms point to vocabulary that appeared or rose after the cutoff.</p>
+          <div id="chart-terms" class="tb-chart tall"></div>
+        </article>
+        <section class="tb-table-wrap">
+          <div class="tb-table-head">
+            <h3>Term summary</h3>
+            <p>Search narrows this table without exporting source text.</p>
+          </div>
+          <div id="table-terms"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-context" class="tb-view" hidden>
+      <div class="tb-grid">
+        <article class="tb-panel">
+          <h2>Context labels</h2>
+          <p>Context counts summarize nearby dictionary labels without publishing Reddit bodies.</p>
+          <div id="chart-context" class="tb-chart"></div>
+        </article>
+        <article class="tb-panel">
+          <h2>Bucket overlap</h2>
+          <p>Overlap helps separate platform, health, academic, material, and social strain vocabularies.</p>
+          <div id="chart-overlap" class="tb-chart"></div>
+        </article>
+        <section class="tb-table-wrap">
+          <div class="tb-table-head">
+            <h3>Context co-occurrence</h3>
+            <p>Pairs with high counts need contextual reading before they become interpretive claims.</p>
+          </div>
+          <div id="table-context-pairs"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-controls" class="tb-view" hidden>
+      <div class="tb-grid">
+        <article class="tb-panel">
+          <h2>Control terms</h2>
+          <p>Control vocabulary gives a rough comparison set for ordinary subreddit activity and college-life talk.</p>
+          <div id="chart-controls" class="tb-chart"></div>
+        </article>
+        <article class="tb-panel">
+          <h2>Candidate terms</h2>
+          <p>Candidate discovery surfaces terms that may deserve later dictionary review.</p>
+          <div id="chart-candidates" class="tb-chart"></div>
+        </article>
+        <section class="tb-table-wrap">
+          <div class="tb-table-head">
+            <h3>Candidate term diagnostics</h3>
+            <p>These terms are suggestions, not added dictionary evidence.</p>
+          </div>
+          <div id="table-candidates"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-downloads" class="tb-view" hidden>
+      <div class="tb-grid">
+        <article class="tb-panel wide">
+          <h2>Public aggregate files</h2>
+          <p>Each CSV matches the JSON used by the charts. Row-level match metadata and Reddit bodies are outside this public site.</p>
+          <div id="download-list" class="tb-downloads"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <noscript>This dashboard requires JavaScript to load the aggregate chart data.</noscript>
+  <script src="https://cdn.jsdelivr.net/npm/frappe-charts@1.6.2/dist/frappe-charts.min.umd.js"></script>
+  <script>
+    window.TERM_BUCKET_DATA_BASE = "../assets/data/pandemic-term-buckets/";
+  </script>
+  <script src="../assets/js/term-buckets.js"></script>
+</body>
+</html>

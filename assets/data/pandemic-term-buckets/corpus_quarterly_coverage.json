@@ -1,0 +1,302 @@
+[
+  {
+    "quarter": "2011Q2",
+    "quarter_start": "2011-04-01",
+    "total_records": 4
+  },
+  {
+    "quarter": "2011Q3",
+    "quarter_start": "2011-07-01",
+    "total_records": 114
+  },
+  {
+    "quarter": "2011Q4",
+    "quarter_start": "2011-10-01",
+    "total_records": 85
+  },
+  {
+    "quarter": "2012Q1",
+    "quarter_start": "2012-01-01",
+    "total_records": 89
+  },
+  {
+    "quarter": "2012Q2",
+    "quarter_start": "2012-04-01",
+    "total_records": 49
+  },
+  {
+    "quarter": "2012Q3",
+    "quarter_start": "2012-07-01",
+    "total_records": 129
+  },
+  {
+    "quarter": "2012Q4",
+    "quarter_start": "2012-10-01",
+    "total_records": 59
+  },
+  {
+    "quarter": "2013Q1",
+    "quarter_start": "2013-01-01",
+    "total_records": 75
+  },
+  {
+    "quarter": "2013Q2",
+    "quarter_start": "2013-04-01",
+    "total_records": 57
+  },
+  {
+    "quarter": "2013Q3",
+    "quarter_start": "2013-07-01",
+    "total_records": 54
+  },
+  {
+    "quarter": "2013Q4",
+    "quarter_start": "2013-10-01",
+    "total_records": 76
+  },
+  {
+    "quarter": "2014Q1",
+    "quarter_start": "2014-01-01",
+    "total_records": 92
+  },
+  {
+    "quarter": "2014Q2",
+    "quarter_start": "2014-04-01",
+    "total_records": 122
+  },
+  {
+    "quarter": "2014Q3",
+    "quarter_start": "2014-07-01",
+    "total_records": 129
+  },
+  {
+    "quarter": "2014Q4",
+    "quarter_start": "2014-10-01",
+    "total_records": 78
+  },
+  {
+    "quarter": "2015Q1",
+    "quarter_start": "2015-01-01",
+    "total_records": 77
+  },
+  {
+    "quarter": "2015Q2",
+    "quarter_start": "2015-04-01",
+    "total_records": 65
+  },
+  {
+    "quarter": "2015Q3",
+    "quarter_start": "2015-07-01",
+    "total_records": 80
+  },
+  {
+    "quarter": "2015Q4",
+    "quarter_start": "2015-10-01",
+    "total_records": 69
+  },
+  {
+    "quarter": "2016Q1",
+    "quarter_start": "2016-01-01",
+    "total_records": 148
+  },
+  {
+    "quarter": "2016Q2",
+    "quarter_start": "2016-04-01",
+    "total_records": 89
+  },
+  {
+    "quarter": "2016Q3",
+    "quarter_start": "2016-07-01",
+    "total_records": 77
+  },
+  {
+    "quarter": "2016Q4",
+    "quarter_start": "2016-10-01",
+    "total_records": 102
+  },
+  {
+    "quarter": "2017Q1",
+    "quarter_start": "2017-01-01",
+    "total_records": 291
+  },
+  {
+    "quarter": "2017Q2",
+    "quarter_start": "2017-04-01",
+    "total_records": 348
+  },
+  {
+    "quarter": "2017Q3",
+    "quarter_start": "2017-07-01",
+    "total_records": 411
+  },
+  {
+    "quarter": "2017Q4",
+    "quarter_start": "2017-10-01",
+    "total_records": 466
+  },
+  {
+    "quarter": "2018Q1",
+    "quarter_start": "2018-01-01",
+    "total_records": 775
+  },
+  {
+    "quarter": "2018Q2",
+    "quarter_start": "2018-04-01",
+    "total_records": 629
+  },
+  {
+    "quarter": "2018Q3",
+    "quarter_start": "2018-07-01",
+    "total_records": 932
+  },
+  {
+    "quarter": "2018Q4",
+    "quarter_start": "2018-10-01",
+    "total_records": 1509
+  },
+  {
+    "quarter": "2019Q1",
+    "quarter_start": "2019-01-01",
+    "total_records": 2248
+  },
+  {
+    "quarter": "2019Q2",
+    "quarter_start": "2019-04-01",
+    "total_records": 2884
+  },
+  {
+    "quarter": "2019Q3",
+    "quarter_start": "2019-07-01",
+    "total_records": 2834
+  },
+  {
+    "quarter": "2019Q4",
+    "quarter_start": "2019-10-01",
+    "total_records": 3700
+  },
+  {
+    "quarter": "2020Q1",
+    "quarter_start": "2020-01-01",
+    "total_records": 4960
+  },
+  {
+    "quarter": "2020Q2",
+    "quarter_start": "2020-04-01",
+    "total_records": 8120
+  },
+  {
+    "quarter": "2020Q3",
+    "quarter_start": "2020-07-01",
+    "total_records": 8844
+  },
+  {
+    "quarter": "2020Q4",
+    "quarter_start": "2020-10-01",
+    "total_records": 9023
+  },
+  {
+    "quarter": "2021Q1",
+    "quarter_start": "2021-01-01",
+    "total_records": 8105
+  },
+  {
+    "quarter": "2021Q2",
+    "quarter_start": "2021-04-01",
+    "total_records": 7573
+  },
+  {
+    "quarter": "2021Q3",
+    "quarter_start": "2021-07-01",
+    "total_records": 6767
+  },
+  {
+    "quarter": "2021Q4",
+    "quarter_start": "2021-10-01",
+    "total_records": 6777
+  },
+  {
+    "quarter": "2022Q1",
+    "quarter_start": "2022-01-01",
+    "total_records": 11891
+  },
+  {
+    "quarter": "2022Q2",
+    "quarter_start": "2022-04-01",
+    "total_records": 9345
+  },
+  {
+    "quarter": "2022Q3",
+    "quarter_start": "2022-07-01",
+    "total_records": 9561
+  },
+  {
+    "quarter": "2022Q4",
+    "quarter_start": "2022-10-01",
+    "total_records": 9448
+  },
+  {
+    "quarter": "2023Q1",
+    "quarter_start": "2023-01-01",
+    "total_records": 10751
+  },
+  {
+    "quarter": "2023Q2",
+    "quarter_start": "2023-04-01",
+    "total_records": 9238
+  },
+  {
+    "quarter": "2023Q3",
+    "quarter_start": "2023-07-01",
+    "total_records": 8602
+  },
+  {
+    "quarter": "2023Q4",
+    "quarter_start": "2023-10-01",
+    "total_records": 10348
+  },
+  {
+    "quarter": "2024Q1",
+    "quarter_start": "2024-01-01",
+    "total_records": 12882
+  },
+  {
+    "quarter": "2024Q2",
+    "quarter_start": "2024-04-01",
+    "total_records": 15006
+  },
+  {
+    "quarter": "2024Q3",
+    "quarter_start": "2024-07-01",
+    "total_records": 23956
+  },
+  {
+    "quarter": "2024Q4",
+    "quarter_start": "2024-10-01",
+    "total_records": 23321
+  },
+  {
+    "quarter": "2025Q1",
+    "quarter_start": "2025-01-01",
+    "total_records": 30016
+  },
+  {
+    "quarter": "2025Q2",
+    "quarter_start": "2025-04-01",
+    "total_records": 27477
+  },
+  {
+    "quarter": "2025Q3",
+    "quarter_start": "2025-07-01",
+    "total_records": 11097
+  },
+  {
+    "quarter": "2025Q4",
+    "quarter_start": "2025-10-01",
+    "total_records": 4396
+  },
+  {
+    "quarter": "2026Q1",
+    "quarter_start": "2026-01-01",
+    "total_records": 868
+  }
+]

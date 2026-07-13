@@ -1,0 +1,75 @@
+bucket,record_type,period,unique_records,total_records,records_per_10k
+"AI, authorship, and educational technology",comment,post,658,231841,28.382
+"AI, authorship, and educational technology",comment,pre,14,15399,9.091
+"AI, authorship, and educational technology",submission,post,132,53940,24.472
+"AI, authorship, and educational technology",submission,pre,3,6138,4.888
+"Accessibility, disability, and accommodations",comment,post,438,231841,18.892
+"Accessibility, disability, and accommodations",comment,pre,13,15399,8.442
+"Accessibility, disability, and accommodations",submission,post,119,53940,22.062
+"Accessibility, disability, and accommodations",submission,pre,5,6138,8.146
+Administrative and platform infrastructure,comment,post,8736,231841,376.81
+Administrative and platform infrastructure,comment,pre,489,15399,317.553
+Administrative and platform infrastructure,submission,post,3721,53940,689.841
+Administrative and platform infrastructure,submission,pre,304,6138,495.275
+"Advising, registration, transfer, and gateway courses",comment,post,15460,231841,666.836
+"Advising, registration, transfer, and gateway courses",comment,pre,936,15399,607.832
+"Advising, registration, transfer, and gateway courses",submission,post,5747,53940,1065.443
+"Advising, registration, transfer, and gateway courses",submission,pre,563,6138,917.237
+"Campus climate, religion, and public identity",comment,post,345,231841,14.881
+"Campus climate, religion, and public identity",comment,pre,22,15399,14.287
+"Campus climate, religion, and public identity",submission,post,113,53940,20.949
+"Campus climate, religion, and public identity",submission,pre,14,6138,22.809
+Campus services and daily logistics,comment,post,6233,231841,268.848
+Campus services and daily logistics,comment,pre,454,15399,294.824
+Campus services and daily logistics,submission,post,1690,53940,313.311
+Campus services and daily logistics,submission,pre,195,6138,317.693
+"Food, transit, and commuting",comment,post,3158,231841,136.214
+"Food, transit, and commuting",comment,pre,238,15399,154.555
+"Food, transit, and commuting",submission,post,744,53940,137.931
+"Food, transit, and commuting",submission,pre,111,6138,180.841
+"Grading, relief, and basic needs",comment,post,2136,231841,92.132
+"Grading, relief, and basic needs",comment,pre,40,15399,25.976
+"Grading, relief, and basic needs",submission,post,879,53940,162.959
+"Grading, relief, and basic needs",submission,pre,35,6138,57.022
+"International, immigration, multilingual, race, gender, and belonging",comment,post,1290,231841,55.642
+"International, immigration, multilingual, race, gender, and belonging",comment,pre,58,15399,37.665
+"International, immigration, multilingual, race, gender, and belonging",submission,post,689,53940,127.735
+"International, immigration, multilingual, race, gender, and belonging",submission,pre,30,6138,48.876
+"Labor, underfunding, and austerity",comment,post,605,231841,26.095
+"Labor, underfunding, and austerity",comment,pre,47,15399,30.521
+"Labor, underfunding, and austerity",submission,post,100,53940,18.539
+"Labor, underfunding, and austerity",submission,pre,14,6138,22.809
+Later culture and method controls,comment,post,770,231841,33.212
+Later culture and method controls,submission,post,515,53940,95.476
+Material conditions and housing,comment,post,2919,231841,125.905
+Material conditions and housing,comment,pre,250,15399,162.348
+Material conditions and housing,submission,post,1021,53940,189.284
+Material conditions and housing,submission,pre,130,6138,211.795
+Mental health and social strain,comment,post,3124,231841,134.748
+Mental health and social strain,comment,pre,187,15399,121.436
+Mental health and social strain,submission,post,903,53940,167.408
+Mental health and social strain,submission,pre,86,6138,140.111
+Public health and campus access,comment,post,3679,231841,158.686
+Public health and campus access,comment,pre,12,15399,7.793
+Public health and campus access,submission,post,985,53940,182.61
+Public health and campus access,submission,pre,6,6138,9.775
+Remote exams and surveillance,comment,post,1274,231841,54.951
+Remote exams and surveillance,comment,pre,100,15399,64.939
+Remote exams and surveillance,submission,post,240,53940,44.494
+Remote exams and surveillance,submission,pre,30,6138,48.876
+Remote instruction and course modality,comment,post,4075,231841,175.767
+Remote instruction and course modality,comment,pre,70,15399,45.457
+Remote instruction and course modality,submission,post,1512,53940,280.311
+Remote instruction and course modality,submission,pre,50,6138,81.46
+"Safety, security, and public conflict",comment,post,1666,231841,71.86
+"Safety, security, and public conflict",comment,pre,42,15399,27.274
+"Safety, security, and public conflict",submission,post,318,53940,58.954
+"Safety, security, and public conflict",submission,pre,29,6138,47.247
+Student group chats and peer networks,comment,post,1053,231841,45.419
+Student group chats and peer networks,comment,pre,46,15399,29.872
+Student group chats and peer networks,submission,post,386,53940,71.561
+Student group chats and peer networks,submission,pre,34,6138,55.393
+"Trust, moderation, scams, and peer repair",comment,post,1299,231841,56.03
+"Trust, moderation, scams, and peer repair",comment,pre,82,15399,53.25
+"Trust, moderation, scams, and peer repair",submission,post,861,53940,159.622
+"Trust, moderation, scams, and peer repair",submission,pre,85,6138,138.482

@@ -1,0 +1,1994 @@
+[
+  {
+    "left_context": "advising/registration",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 9240
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "course modality",
+    "period": "post",
+    "records": 9152
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 8957
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 3748
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 3622
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 3534
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 3342
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 3303
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 3178
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "exam surveillance",
+    "period": "post",
+    "records": 2921
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 2825
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 2285
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "food/transit",
+    "period": "post",
+    "records": 2276
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 2233
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 2071
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 2027
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "ai/authorship",
+    "period": "post",
+    "records": 1927
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 1748
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 1729
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "course modality",
+    "period": "post",
+    "records": 1690
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "course modality",
+    "period": "post",
+    "records": 1681
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "exam surveillance",
+    "period": "post",
+    "records": 1623
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 1602
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 1554
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 1534
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 1480
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "aid and basic needs",
+    "period": "post",
+    "records": 1440
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 1412
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 1388
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 1339
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 1337
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 1164
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "belonging/identity",
+    "period": "post",
+    "records": 1076
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 1065
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "food/transit",
+    "period": "post",
+    "records": 1039
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "course modality",
+    "period": "post",
+    "records": 1014
+  },
+  {
+    "left_context": "safety/security/conflict",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 986
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 971
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 951
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 905
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 901
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 856
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 846
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 833
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 821
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 737
+  },
+  {
+    "left_context": "platform/admin tools",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 705
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "food/transit",
+    "period": "post",
+    "records": 638
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 594
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 594
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "food/transit",
+    "period": "post",
+    "records": 569
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "food/transit",
+    "period": "post",
+    "records": 559
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 555
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 536
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 532
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 517
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 510
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 504
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 499
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "exam surveillance",
+    "period": "post",
+    "records": 486
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 433
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 426
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 419
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 419
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 416
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 414
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 410
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 410
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "belonging/identity",
+    "period": "post",
+    "records": 393
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 383
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 382
+  },
+  {
+    "left_context": "platform/admin tools",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 372
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 367
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "course modality",
+    "period": "post",
+    "records": 360
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 351
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 348
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 333
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 323
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 313
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 313
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 306
+  },
+  {
+    "left_context": "services/logistics",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 285
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 280
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 277
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 265
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 259
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 255
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 253
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "exam surveillance",
+    "period": "post",
+    "records": 247
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "exam surveillance",
+    "period": "post",
+    "records": 244
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 243
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 236
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 236
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 226
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 199
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 198
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 192
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "food/transit",
+    "period": "post",
+    "records": 191
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 184
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "exam surveillance",
+    "period": "post",
+    "records": 157
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "aid and basic needs",
+    "period": "post",
+    "records": 156
+  },
+  {
+    "left_context": "safety/security/conflict",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 156
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 155
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "advising/registration",
+    "period": "post",
+    "records": 153
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 146
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "belonging/identity",
+    "period": "post",
+    "records": 145
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 141
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 136
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 136
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "food/transit",
+    "period": "post",
+    "records": 134
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 133
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 133
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 124
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 114
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "institution response",
+    "period": "post",
+    "records": 109
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "housing/facilities",
+    "period": "post",
+    "records": 104
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "belonging/identity",
+    "period": "post",
+    "records": 103
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "course modality",
+    "period": "post",
+    "records": 100
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 99
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 96
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 96
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 93
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 90
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 90
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 83
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 78
+  },
+  {
+    "left_context": "peer networks/group chats",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 77
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 76
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "campus climate/religion",
+    "period": "post",
+    "records": 72
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 72
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "aid and basic needs",
+    "period": "post",
+    "records": 70
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 68
+  },
+  {
+    "left_context": "platform/admin tools",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 67
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "mental/social",
+    "period": "post",
+    "records": 66
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 65
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 63
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "food/transit",
+    "period": "post",
+    "records": 63
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 53
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 50
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 49
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 49
+  },
+  {
+    "left_context": "peer networks/group chats",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 49
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 47
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "exam surveillance",
+    "period": "post",
+    "records": 45
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 41
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 37
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 33
+  },
+  {
+    "left_context": "peer networks/group chats",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 32
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "campus climate/religion",
+    "period": "post",
+    "records": 31
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 29
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 29
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 28
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "ai/authorship",
+    "period": "post",
+    "records": 27
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 25
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 25
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "campus climate/religion",
+    "period": "post",
+    "records": 24
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 24
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 22
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 18
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 18
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "trust/moderation/peer repair",
+    "period": "post",
+    "records": 16
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "health policy/access",
+    "period": "post",
+    "records": 15
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "campus climate/religion",
+    "period": "post",
+    "records": 13
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "services/logistics",
+    "period": "post",
+    "records": 13
+  },
+  {
+    "left_context": "peer networks/group chats",
+    "right_context": "safety/security/conflict",
+    "period": "post",
+    "records": 11
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 10
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "platform/admin tools",
+    "period": "post",
+    "records": 8
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 8
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "campus climate/religion",
+    "period": "post",
+    "records": 7
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "labor/austerity",
+    "period": "post",
+    "records": 5
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "peer networks/group chats",
+    "period": "post",
+    "records": 1
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "course modality",
+    "period": "pre",
+    "records": 654
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 562
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 503
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 272
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 262
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 255
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 255
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 247
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "exam surveillance",
+    "period": "pre",
+    "records": 201
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 188
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "food/transit",
+    "period": "pre",
+    "records": 187
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 183
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 166
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 148
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 139
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "exam surveillance",
+    "period": "pre",
+    "records": 130
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 130
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 128
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 123
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 114
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 108
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 107
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "course modality",
+    "period": "pre",
+    "records": 102
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "course modality",
+    "period": "pre",
+    "records": 101
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 100
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "ai/authorship",
+    "period": "pre",
+    "records": 97
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 91
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 91
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "food/transit",
+    "period": "pre",
+    "records": 90
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 81
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 78
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 75
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 72
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 65
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "aid and basic needs",
+    "period": "pre",
+    "records": 64
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 62
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "food/transit",
+    "period": "pre",
+    "records": 56
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 55
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "belonging/identity",
+    "period": "pre",
+    "records": 54
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 54
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "course modality",
+    "period": "pre",
+    "records": 50
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 47
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "food/transit",
+    "period": "pre",
+    "records": 44
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 44
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 42
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 41
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 40
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 38
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 37
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 36
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 36
+  },
+  {
+    "left_context": "platform/admin tools",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 34
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 33
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 31
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 31
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 29
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "food/transit",
+    "period": "pre",
+    "records": 27
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "exam surveillance",
+    "period": "pre",
+    "records": 26
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 26
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 25
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 24
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 23
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 23
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 22
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 22
+  },
+  {
+    "left_context": "safety/security/conflict",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 22
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 21
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 21
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 20
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 20
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 19
+  },
+  {
+    "left_context": "platform/admin tools",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 19
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "course modality",
+    "period": "pre",
+    "records": 18
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "belonging/identity",
+    "period": "pre",
+    "records": 18
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 18
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "food/transit",
+    "period": "pre",
+    "records": 17
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "food/transit",
+    "period": "pre",
+    "records": 16
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 16
+  },
+  {
+    "left_context": "services/logistics",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 16
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 15
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "exam surveillance",
+    "period": "pre",
+    "records": 15
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 13
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "exam surveillance",
+    "period": "pre",
+    "records": 12
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 12
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 12
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "health policy/access",
+    "period": "pre",
+    "records": 12
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "course modality",
+    "period": "pre",
+    "records": 11
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 11
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "advising/registration",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "exam surveillance",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "health policy/access",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "course modality",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "institution response",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 10
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "campus climate/religion",
+    "period": "pre",
+    "records": 9
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "food/transit",
+    "period": "pre",
+    "records": 8
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 8
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 8
+  },
+  {
+    "left_context": "safety/security/conflict",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 8
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 7
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 7
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "aid and basic needs",
+    "period": "pre",
+    "records": 7
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 7
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "housing/facilities",
+    "period": "pre",
+    "records": 7
+  },
+  {
+    "left_context": "institution response",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 7
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 7
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "belonging/identity",
+    "period": "pre",
+    "records": 6
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 6
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 6
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 6
+  },
+  {
+    "left_context": "mental/social",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 6
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "aid and basic needs",
+    "period": "pre",
+    "records": 5
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "health policy/access",
+    "period": "pre",
+    "records": 5
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 5
+  },
+  {
+    "left_context": "housing/facilities",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 5
+  },
+  {
+    "left_context": "platform/admin tools",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 5
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "belonging/identity",
+    "period": "pre",
+    "records": 4
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 4
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 4
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "mental/social",
+    "period": "pre",
+    "records": 4
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 4
+  },
+  {
+    "left_context": "food/transit",
+    "right_context": "health policy/access",
+    "period": "pre",
+    "records": 4
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "campus climate/religion",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "health policy/access",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "campus climate/religion",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "health policy/access",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 3
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "advising/registration",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "aid and basic needs",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "exam surveillance",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "exam surveillance",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "labor/austerity",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 2
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "campus climate/religion",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "labor/austerity",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "accessibility/accommodations",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "health policy/access",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "ai/authorship",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "belonging/identity",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "health policy/access",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "peer networks/group chats",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "campus climate/religion",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "safety/security/conflict",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "services/logistics",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "health policy/access",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "peer networks/group chats",
+    "right_context": "platform/admin tools",
+    "period": "pre",
+    "records": 1
+  },
+  {
+    "left_context": "peer networks/group chats",
+    "right_context": "trust/moderation/peer repair",
+    "period": "pre",
+    "records": 1
+  }
+]
